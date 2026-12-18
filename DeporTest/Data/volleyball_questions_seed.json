@@ -1,0 +1,4124 @@
+
+[
+  {
+    "id": "q-vb-saque-easy-01",
+    "sportId": "volleyball",
+    "topicId": "voleibol-saque",
+    "testSetId": "voleibol-saque-easy-t1",
+    "type": "trueFalse",
+    "prompt": "El saque lo realiza el jugador zaguero derecho, ubicado en la zona de saque.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Verdadero"
+      },
+      {
+        "id": "o2",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "El saque es el acto de poner en juego el balón por el jugador zaguero derecho desde la zona de saque.",
+    "ruleReference": "Regla 12 (p. 31)",
+    "difficulty": "easy",
+    "tags": [
+      "saque",
+      "zona de saque"
+    ]
+  },
+  {
+    "id": "q-vb-saque-easy-02",
+    "sportId": "volleyball",
+    "topicId": "voleibol-saque",
+    "testSetId": "voleibol-saque-easy-t1",
+    "type": "singleChoice",
+    "prompt": "¿De cuántos segundos dispone el sacador para golpear el balón tras el silbato del primer árbitro?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "8 segundos"
+      },
+      {
+        "id": "o2",
+        "text": "5 segundos"
+      },
+      {
+        "id": "o3",
+        "text": "12 segundos"
+      },
+      {
+        "id": "o4",
+        "text": "10 segundos"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "El sacador debe golpear el balón dentro de los 8 segundos siguientes al silbato del primer árbitro.",
+    "ruleReference": "Regla 12.4.4 (p. 32)",
+    "difficulty": "easy",
+    "tags": [
+      "saque",
+      "tiempo"
+    ]
+  },
+  {
+    "id": "q-vb-saque-easy-03",
+    "sportId": "volleyball",
+    "topicId": "voleibol-saque",
+    "testSetId": "voleibol-saque-easy-t1",
+    "type": "trueFalse",
+    "prompt": "Durante el saque se permiten dos lanzamientos del balón al aire.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Verdadero"
+      },
+      {
+        "id": "o2",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionIDs": [
+      "o2"
+    ],
+    "explanation": "Solo se permite un lanzamiento al aire. Sí se permite pasar el balón de una mano a otra o botarlo en el piso.",
+    "ruleReference": "Regla 12.4.2 (p. 32)",
+    "difficulty": "easy",
+    "tags": [
+      "saque",
+      "ejecución"
+    ]
+  },
+  {
+    "id": "q-vb-saque-easy-04",
+    "sportId": "volleyball",
+    "topicId": "voleibol-saque",
+    "testSetId": "voleibol-saque-easy-t1",
+    "type": "singleChoice",
+    "prompt": "¿Quién autoriza el saque después de verificar que ambos equipos están listos y el sacador tiene el balón?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "El capitán en juego"
+      },
+      {
+        "id": "o2",
+        "text": "El segundo árbitro"
+      },
+      {
+        "id": "o3",
+        "text": "El anotador"
+      },
+      {
+        "id": "o4",
+        "text": "El primer árbitro"
+      }
+    ],
+    "correctOptionIDs": [
+      "o4"
+    ],
+    "explanation": "El primer árbitro autoriza el saque tras comprobar que los dos equipos están listos y que el sacador posee el balón.",
+    "ruleReference": "Regla 12.3 (p. 32)",
+    "difficulty": "easy",
+    "tags": [
+      "saque",
+      "árbitros"
+    ]
+  },
+  {
+    "id": "q-vb-saque-easy-05",
+    "sportId": "volleyball",
+    "topicId": "voleibol-saque",
+    "testSetId": "voleibol-saque-easy-t1",
+    "type": "trueFalse",
+    "prompt": "Un saque efectuado antes del silbato del árbitro es nulo y debe repetirse.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Verdadero"
+      },
+      {
+        "id": "o2",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "El saque realizado antes del toque de silbato es nulo y se repite.",
+    "ruleReference": "Regla 12.4.5 (p. 32)",
+    "difficulty": "easy",
+    "tags": [
+      "saque",
+      "silbato"
+    ]
+  },
+  {
+    "id": "q-vb-saque-easy-06",
+    "sportId": "volleyball",
+    "topicId": "voleibol-saque",
+    "testSetId": "voleibol-saque-easy-t1",
+    "type": "singleChoice",
+    "prompt": "Cuando el equipo receptor gana la jugada, ¿qué consigue?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "La repetición de la jugada"
+      },
+      {
+        "id": "o2",
+        "text": "Solo el derecho a sacar, sin punto"
+      },
+      {
+        "id": "o3",
+        "text": "Un punto, pero el saque sigue siendo del otro equipo"
+      },
+      {
+        "id": "o4",
+        "text": "Un punto, el derecho a sacar y debe rotar una posición"
+      }
+    ],
+    "correctOptionIDs": [
+      "o4"
+    ],
+    "explanation": "El equipo receptor que gana la jugada anota un punto, obtiene el saque y rota una posición en el sentido de las agujas del reloj.",
+    "ruleReference": "Reglas 6.1.3.2 y 7.6.2 (pp. 22 y 26)",
+    "difficulty": "easy",
+    "tags": [
+      "saque",
+      "rotación",
+      "punto"
+    ]
+  },
+  {
+    "id": "q-vb-saque-easy-07",
+    "sportId": "volleyball",
+    "topicId": "voleibol-saque",
+    "testSetId": "voleibol-saque-easy-t1",
+    "type": "singleChoice",
+    "prompt": "Antes de efectuar el saque, ¿qué está permitido hacer con el balón?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Pasarlo a un compañero"
+      },
+      {
+        "id": "o2",
+        "text": "Pasarlo de una mano a otra o botarlo en el piso"
+      },
+      {
+        "id": "o3",
+        "text": "Botarlo una única vez"
+      },
+      {
+        "id": "o4",
+        "text": "Nada: debe lanzarse al aire de inmediato"
+      }
+    ],
+    "correctOptionIDs": [
+      "o2"
+    ],
+    "explanation": "Está permitido mover el balón de una mano a otra o botarlo en el piso (dribbling); lo que se limita es el lanzamiento al aire (solo uno).",
+    "ruleReference": "Regla 12.4.2 (p. 32)",
+    "difficulty": "easy",
+    "tags": [
+      "saque",
+      "ejecución"
+    ]
+  },
+  {
+    "id": "q-vb-saque-easy-08",
+    "sportId": "volleyball",
+    "topicId": "voleibol-saque",
+    "testSetId": "voleibol-saque-easy-t1",
+    "type": "trueFalse",
+    "prompt": "Después de golpear el balón, el sacador puede pisar o caer dentro del campo.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Verdadero"
+      },
+      {
+        "id": "o2",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "Tras el golpe, el sacador puede pisar o caer fuera de la zona de saque o dentro del campo; lo que no puede es pisar la cancha antes del golpe.",
+    "ruleReference": "Regla 12.4.3 (p. 32)",
+    "difficulty": "easy",
+    "tags": [
+      "saque",
+      "pie"
+    ]
+  },
+  {
+    "id": "q-vb-saque-easy-09",
+    "sportId": "volleyball",
+    "topicId": "voleibol-saque",
+    "testSetId": "voleibol-saque-easy-t1",
+    "type": "singleChoice",
+    "prompt": "¿Qué equipo realiza el primer saque del primer set?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "El equipo visitante"
+      },
+      {
+        "id": "o2",
+        "text": "El equipo local"
+      },
+      {
+        "id": "o3",
+        "text": "El equipo cuyo capitán sea mayor"
+      },
+      {
+        "id": "o4",
+        "text": "El determinado por el sorteo"
+      }
+    ],
+    "correctOptionIDs": [
+      "o4"
+    ],
+    "explanation": "El primer saque del primer set (y del 5.º set) lo realiza el equipo determinado por el sorteo.",
+    "ruleReference": "Reglas 7.1 y 12.1.1 (pp. 23 y 31)",
+    "difficulty": "easy",
+    "tags": [
+      "saque",
+      "sorteo"
+    ]
+  },
+  {
+    "id": "q-vb-saque-easy-10",
+    "sportId": "volleyball",
+    "topicId": "voleibol-saque",
+    "testSetId": "voleibol-saque-easy-t1",
+    "type": "singleChoice",
+    "prompt": "¿Con qué parte del cuerpo se golpea el balón en el saque?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Con las dos manos a la vez"
+      },
+      {
+        "id": "o2",
+        "text": "Solo con la palma de la mano abierta"
+      },
+      {
+        "id": "o3",
+        "text": "Con cualquier parte del cuerpo"
+      },
+      {
+        "id": "o4",
+        "text": "Con una mano o cualquier parte del brazo"
+      }
+    ],
+    "correctOptionIDs": [
+      "o4"
+    ],
+    "explanation": "El balón debe ser golpeado con una mano o cualquier parte del brazo después de ser lanzado o soltado.",
+    "ruleReference": "Regla 12.4.1 (p. 32)",
+    "difficulty": "easy",
+    "tags": [
+      "saque",
+      "ejecución"
+    ]
+  },
+  {
+    "id": "q-vb-saque-medium-01",
+    "sportId": "volleyball",
+    "topicId": "voleibol-saque",
+    "testSetId": "voleibol-saque-medium-t1",
+    "type": "singleChoice",
+    "prompt": "En un set que no es el primero ni el decisivo, ¿quién comienza sacando?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "El equipo que gane un nuevo sorteo"
+      },
+      {
+        "id": "o2",
+        "text": "El equipo que perdió el set anterior"
+      },
+      {
+        "id": "o3",
+        "text": "El equipo que ganó el set anterior"
+      },
+      {
+        "id": "o4",
+        "text": "El equipo que no efectuó el primer saque del set anterior"
+      }
+    ],
+    "correctOptionIDs": [
+      "o4"
+    ],
+    "explanation": "Los demás sets comienzan con el saque del equipo que no sacó primero en el set anterior. Solo el 5.º set se decide con nuevo sorteo.",
+    "ruleReference": "Regla 12.1.2 (p. 32)",
+    "difficulty": "medium",
+    "tags": [
+      "saque",
+      "sets"
+    ]
+  },
+  {
+    "id": "q-vb-saque-medium-02",
+    "sportId": "volleyball",
+    "topicId": "voleibol-saque",
+    "testSetId": "voleibol-saque-medium-t1",
+    "type": "trueFalse",
+    "prompt": "Está permitido bloquear el saque del adversario.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Verdadero"
+      },
+      {
+        "id": "o2",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionIDs": [
+      "o2"
+    ],
+    "explanation": "Bloquear el saque adversario está prohibido y es una falta de bloqueo.",
+    "ruleReference": "Reglas 14.5 y 14.6.3 (p. 35)",
+    "difficulty": "medium",
+    "tags": [
+      "saque",
+      "bloqueo"
+    ]
+  },
+  {
+    "id": "q-vb-saque-medium-03",
+    "sportId": "volleyball",
+    "topicId": "voleibol-saque",
+    "testSetId": "voleibol-saque-medium-t1",
+    "type": "singleChoice",
+    "prompt": "El sacador pisa la línea de fondo en el momento de golpear el balón. ¿Qué se sanciona?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Falta de saque: punto y saque para el adversario"
+      },
+      {
+        "id": "o2",
+        "text": "Se repite el saque"
+      },
+      {
+        "id": "o3",
+        "text": "No hay falta si el balón cruza la red"
+      },
+      {
+        "id": "o4",
+        "text": "Amonestación por demora"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "Al golpear (o elevarse en un saque en salto) el sacador no puede tocar la cancha, línea de fondo incluida. Es falta de saque.",
+    "ruleReference": "Reglas 12.4.3 y 12.6.1.2 (pp. 32-33)",
+    "difficulty": "medium",
+    "tags": [
+      "saque",
+      "faltas",
+      "pie"
+    ]
+  },
+  {
+    "id": "q-vb-saque-medium-04",
+    "sportId": "volleyball",
+    "topicId": "voleibol-saque",
+    "testSetId": "voleibol-saque-medium-t1",
+    "type": "singleChoice",
+    "prompt": "Un saque correctamente golpeado toca a un jugador del propio equipo sacador. ¿Qué ocurre?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Solo es falta si toca al sacador"
+      },
+      {
+        "id": "o2",
+        "text": "Es falta del equipo que saca"
+      },
+      {
+        "id": "o3",
+        "text": "Se repite el saque"
+      },
+      {
+        "id": "o4",
+        "text": "La jugada continúa con normalidad"
+      }
+    ],
+    "correctOptionIDs": [
+      "o2"
+    ],
+    "explanation": "Tras el golpe correcto, el saque se convierte en falta si el balón toca a un jugador del equipo sacador o no cruza el plano de la red por el espacio de paso.",
+    "ruleReference": "Regla 12.6.2.1 (p. 33)",
+    "difficulty": "medium",
+    "tags": [
+      "saque",
+      "faltas"
+    ]
+  },
+  {
+    "id": "q-vb-saque-medium-05",
+    "sportId": "volleyball",
+    "topicId": "voleibol-saque",
+    "testSetId": "voleibol-saque-medium-t1",
+    "type": "trueFalse",
+    "prompt": "Si el sacador comete una falta de saque y un receptor está fuera de posición, se sanciona la falta del sacador.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Verdadero"
+      },
+      {
+        "id": "o2",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "La falta de saque cometida en el momento del golpe prevalece sobre la falta de posición.",
+    "ruleReference": "Reglas 7.5.2 y 12.7.1 (pp. 26 y 33)",
+    "difficulty": "medium",
+    "tags": [
+      "saque",
+      "posición"
+    ]
+  },
+  {
+    "id": "q-vb-saque-medium-06",
+    "sportId": "volleyball",
+    "topicId": "voleibol-saque",
+    "testSetId": "voleibol-saque-medium-t1",
+    "type": "singleChoice",
+    "prompt": "¿Qué es una pantalla en el saque?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Ocultar al receptor el golpe de saque y la trayectoria del balón"
+      },
+      {
+        "id": "o2",
+        "text": "Hacer un saque sin lanzar el balón"
+      },
+      {
+        "id": "o3",
+        "text": "Un saque que toca la red"
+      },
+      {
+        "id": "o4",
+        "text": "Lanzar el balón a la zona libre rival"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "Hay pantalla cuando jugadores del equipo sacador (moviendo brazos, saltando, desplazándose o agrupándose) ocultan el golpe y la trayectoria hasta que el balón alcanza el plano de la red.",
+    "ruleReference": "Regla 12.5.2 (p. 32)",
+    "difficulty": "medium",
+    "tags": [
+      "saque",
+      "pantalla"
+    ]
+  },
+  {
+    "id": "q-vb-saque-medium-07",
+    "sportId": "volleyball",
+    "topicId": "voleibol-saque",
+    "testSetId": "voleibol-saque-medium-t1",
+    "type": "singleChoice",
+    "prompt": "Si el primer árbitro sospecha que los jugadores del equipo que saca levantan las manos deliberadamente para hacer pantalla, ¿qué puede hacer?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Repetir el saque sin más"
+      },
+      {
+        "id": "o2",
+        "text": "Expulsar al jugador"
+      },
+      {
+        "id": "o3",
+        "text": "Sancionar de inmediato con castigo"
+      },
+      {
+        "id": "o4",
+        "text": "Advertir al equipo a través del capitán en juego"
+      }
+    ],
+    "correctOptionIDs": [
+      "o4"
+    ],
+    "explanation": "Está prohibido levantar las manos por encima de la cabeza durante el golpe de saque hasta que el balón cruce la red. El 1.er árbitro puede avisar al equipo a través del capitán en juego.",
+    "ruleReference": "Regla 12.5.3 (p. 33)",
+    "difficulty": "medium",
+    "tags": [
+      "saque",
+      "pantalla",
+      "árbitros"
+    ]
+  },
+  {
+    "id": "q-vb-saque-medium-08",
+    "sportId": "volleyball",
+    "topicId": "voleibol-saque",
+    "testSetId": "voleibol-saque-medium-t1",
+    "type": "singleChoice",
+    "prompt": "¿Desde qué momento está el balón en juego?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Desde que el balón cruza la red"
+      },
+      {
+        "id": "o2",
+        "text": "Desde que el sacador lanza el balón"
+      },
+      {
+        "id": "o3",
+        "text": "Desde el silbato del árbitro"
+      },
+      {
+        "id": "o4",
+        "text": "Desde el golpe de saque autorizado por el primer árbitro"
+      }
+    ],
+    "correctOptionIDs": [
+      "o4"
+    ],
+    "explanation": "El balón está en juego desde el momento del golpe de saque autorizado por el primer árbitro.",
+    "ruleReference": "Regla 8.1 (p. 27)",
+    "difficulty": "medium",
+    "tags": [
+      "saque",
+      "balón en juego"
+    ]
+  },
+  {
+    "id": "q-vb-saque-medium-09",
+    "sportId": "volleyball",
+    "topicId": "voleibol-saque",
+    "testSetId": "voleibol-saque-medium-t1",
+    "type": "singleChoice",
+    "prompt": "Un saque bien golpeado cruza el plano de la red por fuera de la antena. ¿Qué se sanciona?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Se repite el saque"
+      },
+      {
+        "id": "o2",
+        "text": "La jugada continúa si el receptor lo toca"
+      },
+      {
+        "id": "o3",
+        "text": "Falta del equipo que saca"
+      },
+      {
+        "id": "o4",
+        "text": "Punto para el equipo que saca"
+      }
+    ],
+    "correctOptionIDs": [
+      "o3"
+    ],
+    "explanation": "El saque debe cruzar el plano vertical de la red completamente por el espacio de paso; si pasa por fuera de las antenas es balón fuera.",
+    "ruleReference": "Reglas 12.6.2.1 y 8.4.4 (pp. 33 y 27)",
+    "difficulty": "medium",
+    "tags": [
+      "saque",
+      "antenas",
+      "espacio de paso"
+    ]
+  },
+  {
+    "id": "q-vb-saque-medium-10",
+    "sportId": "volleyball",
+    "topicId": "voleibol-saque",
+    "testSetId": "voleibol-saque-medium-t1",
+    "type": "trueFalse",
+    "prompt": "Un saque que toca la red y cruza por el espacio de paso es válido.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Verdadero"
+      },
+      {
+        "id": "o2",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "Un balón que cruza la red puede tocarla; el saque solo es falta si no llega a cruzar el plano de la red por el espacio de paso.",
+    "ruleReference": "Reglas 10.2 y 12.6.2.1 (pp. 30 y 33)",
+    "difficulty": "medium",
+    "tags": [
+      "saque",
+      "red"
+    ]
+  },
+  {
+    "id": "q-vb-saque-hard-01",
+    "sportId": "volleyball",
+    "topicId": "voleibol-saque",
+    "testSetId": "voleibol-saque-hard-t1",
+    "type": "singleChoice",
+    "prompt": "El sacador pisa la línea de fondo al golpear y, además, un receptor está fuera de posición. ¿Qué se sanciona?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Solo la falta de saque, que prevalece"
+      },
+      {
+        "id": "o2",
+        "text": "Ambas faltas: dos puntos para el adversario"
+      },
+      {
+        "id": "o3",
+        "text": "Doble falta y se repite la jugada"
+      },
+      {
+        "id": "o4",
+        "text": "Solo la falta de posición"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "Si el sacador comete falta en el momento del golpe, la falta de saque prevalece sobre la de posición.",
+    "ruleReference": "Reglas 7.5.2 y 12.7.1 (pp. 26 y 33)",
+    "difficulty": "hard",
+    "tags": [
+      "saque",
+      "posición",
+      "faltas"
+    ]
+  },
+  {
+    "id": "q-vb-saque-hard-02",
+    "sportId": "volleyball",
+    "topicId": "voleibol-saque",
+    "testSetId": "voleibol-saque-hard-t1",
+    "type": "singleChoice",
+    "prompt": "El saque es correcto pero cae 'fuera', y un receptor estaba fuera de posición en el golpe. ¿Qué falta se sanciona?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Doble falta"
+      },
+      {
+        "id": "o2",
+        "text": "La del saque que cae fuera"
+      },
+      {
+        "id": "o3",
+        "text": "Ninguna: se repite el saque"
+      },
+      {
+        "id": "o4",
+        "text": "La falta de posición, por haberse cometido primero"
+      }
+    ],
+    "correctOptionIDs": [
+      "o4"
+    ],
+    "explanation": "Si la ejecución es correcta y el saque se convierte en falta después (cae fuera, pasa sobre pantalla...), la falta de posición se cometió primero y es la que se sanciona.",
+    "ruleReference": "Reglas 12.7.2 y 7.5.3 (pp. 33 y 26)",
+    "difficulty": "hard",
+    "tags": [
+      "saque",
+      "posición",
+      "faltas"
+    ]
+  },
+  {
+    "id": "q-vb-saque-hard-03",
+    "sportId": "volleyball",
+    "topicId": "voleibol-saque",
+    "testSetId": "voleibol-saque-hard-t1",
+    "type": "singleChoice",
+    "prompt": "¿Qué señal oficial indica una demora en el saque?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Levantar 8 dedos, desplegados entre sí"
+      },
+      {
+        "id": "o2",
+        "text": "Cruzar los antebrazos delante del pecho"
+      },
+      {
+        "id": "o3",
+        "text": "Levantar el brazo extendido con la palma hacia arriba"
+      },
+      {
+        "id": "o4",
+        "text": "Levantar 4 dedos, desplegados entre sí"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "La señal n.º 11 (demora en el saque) consiste en levantar 8 dedos, en alusión a los 8 segundos de la regla 12.4.4.",
+    "ruleReference": "Regla 12.4.4 y Diagrama 11 (11) (pp. 32 y 75)",
+    "difficulty": "hard",
+    "tags": [
+      "saque",
+      "señales",
+      "tiempo"
+    ]
+  },
+  {
+    "id": "q-vb-saque-hard-04",
+    "sportId": "volleyball",
+    "topicId": "voleibol-saque",
+    "testSetId": "voleibol-saque-hard-t1",
+    "type": "trueFalse",
+    "prompt": "Un Líbero puede ejecutar el saque si ocupa la posición de zaguero derecho.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Verdadero"
+      },
+      {
+        "id": "o2",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionIDs": [
+      "o2"
+    ],
+    "explanation": "El Líbero no puede sacar, bloquear ni intentar bloquear.",
+    "ruleReference": "Regla 19.3.1.3 (p. 42)",
+    "difficulty": "hard",
+    "tags": [
+      "saque",
+      "líbero"
+    ]
+  },
+  {
+    "id": "q-vb-saque-hard-05",
+    "sportId": "volleyball",
+    "topicId": "voleibol-saque",
+    "testSetId": "voleibol-saque-hard-t1",
+    "type": "singleChoice",
+    "prompt": "En un saque en salto, el jugador despega desde la zona de saque, golpea el balón y cae dentro del campo. ¿Es legal?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "No, es falta de pie"
+      },
+      {
+        "id": "o2",
+        "text": "Sí, puede caer dentro del campo tras el golpe"
+      },
+      {
+        "id": "o3",
+        "text": "Sí, pero solo si cae sobre la línea"
+      },
+      {
+        "id": "o4",
+        "text": "No, es falta de posición"
+      }
+    ],
+    "correctOptionIDs": [
+      "o2"
+    ],
+    "explanation": "Lo que se controla es el momento del golpe o del despegue; después de golpear, el sacador puede pisar o caer fuera de la zona de saque o dentro del campo.",
+    "ruleReference": "Regla 12.4.3 (p. 32)",
+    "difficulty": "hard",
+    "tags": [
+      "saque",
+      "saque en salto",
+      "pie"
+    ]
+  },
+  {
+    "id": "q-vb-saque-hard-06",
+    "sportId": "volleyball",
+    "topicId": "voleibol-saque",
+    "testSetId": "voleibol-saque-hard-t1",
+    "type": "singleChoice",
+    "prompt": "Cuando el equipo receptor gana el derecho a sacar, ¿quién ejecuta el saque?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "El zaguero central"
+      },
+      {
+        "id": "o2",
+        "text": "El delantero izquierdo"
+      },
+      {
+        "id": "o3",
+        "text": "El jugador que pasa de delantero derecho a zaguero derecho"
+      },
+      {
+        "id": "o4",
+        "text": "El jugador que sacó antes"
+      }
+    ],
+    "correctOptionIDs": [
+      "o3"
+    ],
+    "explanation": "Tras rotar, saca el jugador que pasa de la posición 2 (delantero derecho) a la posición 1 (zaguero derecho).",
+    "ruleReference": "Reglas 12.2.2.2 y 7.6.2 (pp. 32 y 26)",
+    "difficulty": "hard",
+    "tags": [
+      "saque",
+      "rotación"
+    ]
+  },
+  {
+    "id": "q-vb-saque-hard-07",
+    "sportId": "volleyball",
+    "topicId": "voleibol-saque",
+    "testSetId": "voleibol-saque-hard-t1",
+    "type": "singleChoice",
+    "prompt": "¿Cuándo es falta completar un golpe de ataque sobre el saque adversario?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Cuando el balón está en la zona de frente y completamente por encima del borde superior de la red"
+      },
+      {
+        "id": "o2",
+        "text": "Solo si el atacante es un zaguero que despega desde detrás de la línea de ataque"
+      },
+      {
+        "id": "o3",
+        "text": "Solo si el balón está en la zona de fondo y por debajo de la red"
+      },
+      {
+        "id": "o4",
+        "text": "Siempre que el balón esté por encima del borde superior de la red, en cualquier zona"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "Ningún jugador puede completar un golpe de ataque sobre el saque del adversario cuando el balón está en la zona de frente y completamente por encima del borde superior de la red.",
+    "ruleReference": "Reglas 13.2.4 y 13.3.4 (p. 34)",
+    "difficulty": "hard",
+    "tags": [
+      "saque",
+      "ataque"
+    ]
+  },
+  {
+    "id": "q-vb-saque-hard-08",
+    "sportId": "volleyball",
+    "topicId": "voleibol-saque",
+    "testSetId": "voleibol-saque-hard-t1",
+    "type": "singleChoice",
+    "prompt": "Tras el silbato para el saque, pero antes del golpe, se produce un reemplazo de Líbero. ¿Cómo actúan los árbitros?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Anulan el saque y rectifican el reemplazo"
+      },
+      {
+        "id": "o2",
+        "text": "Lo rechazan y repiten el saque"
+      },
+      {
+        "id": "o3",
+        "text": "Sancionan con castigo por demora de inmediato"
+      },
+      {
+        "id": "o4",
+        "text": "No lo rechazan; al final de la jugada informan al capitán en juego de que no es un procedimiento permitido"
+      }
+    ],
+    "correctOptionIDs": [
+      "o4"
+    ],
+    "explanation": "Ese reemplazo no debe rechazarse, pero se avisa al capitán en juego al final de la jugada; su repetición estará sujeta a sanciones por demora.",
+    "ruleReference": "Regla 19.3.2.5 (p. 43)",
+    "difficulty": "hard",
+    "tags": [
+      "saque",
+      "líbero",
+      "demora"
+    ]
+  },
+  {
+    "id": "q-vb-saque-hard-09",
+    "sportId": "volleyball",
+    "topicId": "voleibol-saque",
+    "testSetId": "voleibol-saque-hard-t1",
+    "type": "singleChoice",
+    "prompt": "Un saque correctamente ejecutado pasa por encima de una pantalla colectiva. ¿Qué se sanciona?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "No hay falta si el balón cruza por el espacio de paso"
+      },
+      {
+        "id": "o2",
+        "text": "Falta de posición del equipo receptor"
+      },
+      {
+        "id": "o3",
+        "text": "Falta del equipo sacador"
+      },
+      {
+        "id": "o4",
+        "text": "Se repite el saque"
+      }
+    ],
+    "correctOptionIDs": [
+      "o3"
+    ],
+    "explanation": "Tras el golpe correcto, el saque se convierte en falta si pasa sobre una pantalla.",
+    "ruleReference": "Reglas 12.6.2.3 y 12.5 (p. 33)",
+    "difficulty": "hard",
+    "tags": [
+      "saque",
+      "pantalla",
+      "faltas"
+    ]
+  },
+  {
+    "id": "q-vb-saque-hard-10",
+    "sportId": "volleyball",
+    "topicId": "voleibol-saque",
+    "testSetId": "voleibol-saque-hard-t1",
+    "type": "singleChoice",
+    "prompt": "Un jugador del equipo que saca (que no es el sacador) pisa fuera de su campo en el momento del golpe de saque. ¿Qué falta es?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Falta de saque del sacador"
+      },
+      {
+        "id": "o2",
+        "text": "Falta de rotación"
+      },
+      {
+        "id": "o3",
+        "text": "No es falta: los jugadores del equipo sacador son libres"
+      },
+      {
+        "id": "o4",
+        "text": "Falta de posición del equipo que saca"
+      }
+    ],
+    "correctOptionIDs": [
+      "o4"
+    ],
+    "explanation": "En el golpe de saque cada equipo debe estar dentro de su propio campo (excepto el sacador). Los jugadores del equipo sacador son libres de ocupar cualquier posición, pero dentro de su campo. El juez de línea lo señala.",
+    "ruleReference": "Reglas 7.4, 7.5.1 y 29.2.1.4 (pp. 25, 26 y 58)",
+    "difficulty": "hard",
+    "tags": [
+      "saque",
+      "posición",
+      "jueces de línea"
+    ]
+  },
+  {
+    "id": "q-vb-rot-easy-01",
+    "sportId": "volleyball",
+    "topicId": "voleibol-rotacion-posiciones",
+    "testSetId": "voleibol-rotacion-posiciones-easy-t1",
+    "type": "singleChoice",
+    "prompt": "¿Cuántos jugadores debe haber siempre en juego por equipo?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Doce"
+      },
+      {
+        "id": "o2",
+        "text": "Cinco"
+      },
+      {
+        "id": "o3",
+        "text": "Seis"
+      },
+      {
+        "id": "o4",
+        "text": "Siete"
+      }
+    ],
+    "correctOptionIDs": [
+      "o3"
+    ],
+    "explanation": "Debe haber siempre seis jugadores por equipo en juego.",
+    "ruleReference": "Regla 7.3.1 (p. 24)",
+    "difficulty": "easy",
+    "tags": [
+      "rotación",
+      "jugadores"
+    ]
+  },
+  {
+    "id": "q-vb-rot-easy-02",
+    "sportId": "volleyball",
+    "topicId": "voleibol-rotacion-posiciones",
+    "testSetId": "voleibol-rotacion-posiciones-easy-t1",
+    "type": "singleChoice",
+    "prompt": "¿En qué sentido rotan los jugadores del equipo que gana el derecho a sacar?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "De izquierda a derecha sin un orden fijo"
+      },
+      {
+        "id": "o2",
+        "text": "En el sentido de las agujas del reloj"
+      },
+      {
+        "id": "o3",
+        "text": "En sentido contrario a las agujas del reloj"
+      },
+      {
+        "id": "o4",
+        "text": "No rotan: solo cambian de zona"
+      }
+    ],
+    "correctOptionIDs": [
+      "o2"
+    ],
+    "explanation": "Los jugadores del equipo que gana el saque rotan una posición en el sentido de las agujas del reloj.",
+    "ruleReference": "Regla 7.6.2 (p. 26)",
+    "difficulty": "easy",
+    "tags": [
+      "rotación"
+    ]
+  },
+  {
+    "id": "q-vb-rot-easy-03",
+    "sportId": "volleyball",
+    "topicId": "voleibol-rotacion-posiciones",
+    "testSetId": "voleibol-rotacion-posiciones-easy-t1",
+    "type": "trueFalse",
+    "prompt": "Las posiciones 4, 3 y 2 las ocupan los jugadores delanteros.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Verdadero"
+      },
+      {
+        "id": "o2",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "Los tres jugadores frente a la red son delanteros: 4 (izquierdo), 3 (centro) y 2 (derecho).",
+    "ruleReference": "Regla 7.4.1.1 (p. 25)",
+    "difficulty": "easy",
+    "tags": [
+      "posiciones",
+      "delanteros"
+    ]
+  },
+  {
+    "id": "q-vb-rot-easy-04",
+    "sportId": "volleyball",
+    "topicId": "voleibol-rotacion-posiciones",
+    "testSetId": "voleibol-rotacion-posiciones-easy-t1",
+    "type": "singleChoice",
+    "prompt": "¿Qué posición ocupa el zaguero derecho?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "La posición 1"
+      },
+      {
+        "id": "o2",
+        "text": "La posición 5"
+      },
+      {
+        "id": "o3",
+        "text": "La posición 2"
+      },
+      {
+        "id": "o4",
+        "text": "La posición 6"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "Los zagueros ocupan las posiciones 5 (izquierdo), 6 (centro) y 1 (derecho).",
+    "ruleReference": "Regla 7.4.1.2 (p. 25)",
+    "difficulty": "easy",
+    "tags": [
+      "posiciones",
+      "zagueros"
+    ]
+  },
+  {
+    "id": "q-vb-rot-easy-05",
+    "sportId": "volleyball",
+    "topicId": "voleibol-rotacion-posiciones",
+    "testSetId": "voleibol-rotacion-posiciones-easy-t1",
+    "type": "singleChoice",
+    "prompt": "¿Qué indica la formación inicial del equipo?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Los jugadores que no jugarán el set"
+      },
+      {
+        "id": "o2",
+        "text": "El orden de los tiempos de descanso"
+      },
+      {
+        "id": "o3",
+        "text": "El orden en que entrarán los sustitutos"
+      },
+      {
+        "id": "o4",
+        "text": "El orden de rotación de los jugadores"
+      }
+    ],
+    "correctOptionIDs": [
+      "o4"
+    ],
+    "explanation": "La formación inicial indica el orden de rotación, que debe mantenerse a lo largo del set.",
+    "ruleReference": "Regla 7.3.1 (p. 24)",
+    "difficulty": "easy",
+    "tags": [
+      "rotación",
+      "formación inicial"
+    ]
+  },
+  {
+    "id": "q-vb-rot-easy-06",
+    "sportId": "volleyball",
+    "topicId": "voleibol-rotacion-posiciones",
+    "testSetId": "voleibol-rotacion-posiciones-easy-t1",
+    "type": "trueFalse",
+    "prompt": "El orden de rotación puede modificarse libremente durante el set.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Verdadero"
+      },
+      {
+        "id": "o2",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionIDs": [
+      "o2"
+    ],
+    "explanation": "El orden de rotación fijado por la formación inicial debe mantenerse a lo largo de todo el set.",
+    "ruleReference": "Regla 7.3.1 (p. 24)",
+    "difficulty": "easy",
+    "tags": [
+      "rotación"
+    ]
+  },
+  {
+    "id": "q-vb-rot-easy-07",
+    "sportId": "volleyball",
+    "topicId": "voleibol-rotacion-posiciones",
+    "testSetId": "voleibol-rotacion-posiciones-easy-t1",
+    "type": "singleChoice",
+    "prompt": "¿A quién entrega el entrenador la ficha de posiciones antes de cada set?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Al primer árbitro"
+      },
+      {
+        "id": "o2",
+        "text": "Al capitán en juego"
+      },
+      {
+        "id": "o3",
+        "text": "Al segundo árbitro o al anotador"
+      },
+      {
+        "id": "o4",
+        "text": "Al juez de línea"
+      }
+    ],
+    "correctOptionIDs": [
+      "o3"
+    ],
+    "explanation": "La ficha de posiciones, completada y firmada, se entrega al segundo árbitro o al anotador (o se envía a la hoja electrónica).",
+    "ruleReference": "Regla 7.3.2 (p. 24)",
+    "difficulty": "easy",
+    "tags": [
+      "formación inicial",
+      "árbitros"
+    ]
+  },
+  {
+    "id": "q-vb-rot-easy-08",
+    "sportId": "volleyball",
+    "topicId": "voleibol-rotacion-posiciones",
+    "testSetId": "voleibol-rotacion-posiciones-easy-t1",
+    "type": "singleChoice",
+    "prompt": "¿Qué posiciones ocupan los jugadores zagueros?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "4, 3 y 2"
+      },
+      {
+        "id": "o2",
+        "text": "1, 2 y 3"
+      },
+      {
+        "id": "o3",
+        "text": "5, 6 y 1"
+      },
+      {
+        "id": "o4",
+        "text": "4, 5 y 6"
+      }
+    ],
+    "correctOptionIDs": [
+      "o3"
+    ],
+    "explanation": "Los jugadores zagueros ocupan las posiciones 5, 6 y 1.",
+    "ruleReference": "Regla 7.4.1.2 (p. 25)",
+    "difficulty": "easy",
+    "tags": [
+      "posiciones",
+      "zagueros"
+    ]
+  },
+  {
+    "id": "q-vb-rot-easy-09",
+    "sportId": "volleyball",
+    "topicId": "voleibol-rotacion-posiciones",
+    "testSetId": "voleibol-rotacion-posiciones-easy-t1",
+    "type": "singleChoice",
+    "prompt": "¿Cómo se denomina a los jugadores que no están en la formación inicial de un set (salvo los Líberos)?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Sustitutos para ese set"
+      },
+      {
+        "id": "o2",
+        "text": "Jugadores no registrados"
+      },
+      {
+        "id": "o3",
+        "text": "Capitanes"
+      },
+      {
+        "id": "o4",
+        "text": "Jugadores en reserva permanente"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "Los jugadores no incluidos en la formación inicial del set son sustitutos para ese set, excepto los Líberos.",
+    "ruleReference": "Regla 7.3.3 (p. 24)",
+    "difficulty": "easy",
+    "tags": [
+      "formación inicial",
+      "sustitutos"
+    ]
+  },
+  {
+    "id": "q-vb-rot-easy-10",
+    "sportId": "volleyball",
+    "topicId": "voleibol-rotacion-posiciones",
+    "testSetId": "voleibol-rotacion-posiciones-easy-t1",
+    "type": "trueFalse",
+    "prompt": "En la rotación, el jugador de la posición 2 pasa a la posición 1.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Verdadero"
+      },
+      {
+        "id": "o2",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "Al rotar, el jugador de la posición 2 pasa a la 1 (y saca), el de la 1 pasa a la 6, etc.",
+    "ruleReference": "Regla 7.6.2 (p. 26)",
+    "difficulty": "easy",
+    "tags": [
+      "rotación"
+    ]
+  },
+  {
+    "id": "q-vb-rot-medium-01",
+    "sportId": "volleyball",
+    "topicId": "voleibol-rotacion-posiciones",
+    "testSetId": "voleibol-rotacion-posiciones-medium-t1",
+    "type": "singleChoice",
+    "prompt": "¿Qué relación de posición debe haber entre un zaguero y su delantero correspondiente?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Deben estar siempre a la misma distancia de la red"
+      },
+      {
+        "id": "o2",
+        "text": "El zaguero debe estar más lejos de la línea central"
+      },
+      {
+        "id": "o3",
+        "text": "El zaguero debe estar más cerca de la red"
+      },
+      {
+        "id": "o4",
+        "text": "El delantero debe estar más lejos de la línea central"
+      }
+    ],
+    "correctOptionIDs": [
+      "o2"
+    ],
+    "explanation": "Cada zaguero debe estar ubicado más lejos de la línea central que su delantero correspondiente.",
+    "ruleReference": "Regla 7.4.2.1 (p. 25)",
+    "difficulty": "medium",
+    "tags": [
+      "posiciones"
+    ]
+  },
+  {
+    "id": "q-vb-rot-medium-02",
+    "sportId": "volleyball",
+    "topicId": "voleibol-rotacion-posiciones",
+    "testSetId": "voleibol-rotacion-posiciones-medium-t1",
+    "type": "singleChoice",
+    "prompt": "¿Cómo se determina y controla la posición de los jugadores?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Por la posición del tronco"
+      },
+      {
+        "id": "o2",
+        "text": "Por la posición de las manos"
+      },
+      {
+        "id": "o3",
+        "text": "Por la posición de los pies en contacto con el piso"
+      },
+      {
+        "id": "o4",
+        "text": "Por el número de camiseta"
+      }
+    ],
+    "correctOptionIDs": [
+      "o3"
+    ],
+    "explanation": "La posición se controla por los pies en contacto con el piso; el último contacto con el piso fija la posición.",
+    "ruleReference": "Regla 7.4.3 (p. 25)",
+    "difficulty": "medium",
+    "tags": [
+      "posiciones",
+      "pies"
+    ]
+  },
+  {
+    "id": "q-vb-rot-medium-03",
+    "sportId": "volleyball",
+    "topicId": "voleibol-rotacion-posiciones",
+    "testSetId": "voleibol-rotacion-posiciones-medium-t1",
+    "type": "trueFalse",
+    "prompt": "Tras el golpe de saque, los jugadores de ambos equipos pueden ocupar cualquier posición en su campo.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Verdadero"
+      },
+      {
+        "id": "o2",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "Después del golpe de saque los jugadores pueden moverse y ocupar cualquier posición en su propio campo y en la zona libre.",
+    "ruleReference": "Regla 7.4.4 (p. 25)",
+    "difficulty": "medium",
+    "tags": [
+      "posiciones"
+    ]
+  },
+  {
+    "id": "q-vb-rot-medium-04",
+    "sportId": "volleyball",
+    "topicId": "voleibol-rotacion-posiciones",
+    "testSetId": "voleibol-rotacion-posiciones-medium-t1",
+    "type": "singleChoice",
+    "prompt": "¿Cuáles son las consecuencias de una falta de posición?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Se repite la jugada"
+      },
+      {
+        "id": "o2",
+        "text": "Amonestación al capitán en juego"
+      },
+      {
+        "id": "o3",
+        "text": "Punto y saque para el adversario, y se rectifican las posiciones"
+      },
+      {
+        "id": "o4",
+        "text": "Solo se rectifican las posiciones"
+      }
+    ],
+    "correctOptionIDs": [
+      "o3"
+    ],
+    "explanation": "La falta de posición se sanciona con un punto y el saque para el adversario, y las posiciones deben rectificarse.",
+    "ruleReference": "Regla 7.5.4 (p. 26)",
+    "difficulty": "medium",
+    "tags": [
+      "posiciones",
+      "faltas"
+    ]
+  },
+  {
+    "id": "q-vb-rot-medium-05",
+    "sportId": "volleyball",
+    "topicId": "voleibol-rotacion-posiciones",
+    "testSetId": "voleibol-rotacion-posiciones-medium-t1",
+    "type": "singleChoice",
+    "prompt": "¿Cuándo comete un equipo una falta de posición?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Cuando entra un sustituto sin avisar al anotador"
+      },
+      {
+        "id": "o2",
+        "text": "Cuando el equipo rota tras ganar un punto"
+      },
+      {
+        "id": "o3",
+        "text": "Cuando algún jugador no está en su posición correcta al golpear el sacador el balón"
+      },
+      {
+        "id": "o4",
+        "text": "Cuando un jugador cruza la línea central tras el saque"
+      }
+    ],
+    "correctOptionIDs": [
+      "o3"
+    ],
+    "explanation": "Se comete falta de posición si algún jugador no está en su posición correcta en el momento en que el sacador golpea el balón.",
+    "ruleReference": "Regla 7.5.1 (p. 26)",
+    "difficulty": "medium",
+    "tags": [
+      "posiciones",
+      "faltas"
+    ]
+  },
+  {
+    "id": "q-vb-rot-medium-06",
+    "sportId": "volleyball",
+    "topicId": "voleibol-rotacion-posiciones",
+    "testSetId": "voleibol-rotacion-posiciones-medium-t1",
+    "type": "singleChoice",
+    "prompt": "Tras una falta de rotación, ¿qué ocurre con los puntos anotados por el equipo infractor desde el momento exacto de la falta?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Se reparten entre ambos equipos"
+      },
+      {
+        "id": "o2",
+        "text": "Se cancelan también los del adversario"
+      },
+      {
+        "id": "o3",
+        "text": "Se mantienen todos"
+      },
+      {
+        "id": "o4",
+        "text": "Se cancelan; los del adversario siguen siendo válidos"
+      }
+    ],
+    "correctOptionIDs": [
+      "o4"
+    ],
+    "explanation": "El anotador determina el momento exacto de la falta y se cancelan los puntos del equipo infractor desde ese momento; los puntos del adversario permanecen.",
+    "ruleReference": "Regla 7.7.2 (p. 26)",
+    "difficulty": "medium",
+    "tags": [
+      "rotación",
+      "faltas"
+    ]
+  },
+  {
+    "id": "q-vb-rot-medium-07",
+    "sportId": "volleyball",
+    "topicId": "voleibol-rotacion-posiciones",
+    "testSetId": "voleibol-rotacion-posiciones-medium-t1",
+    "type": "trueFalse",
+    "prompt": "Solo el equipo receptor está obligado a respetar el orden de rotación en el momento del golpe de saque.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Verdadero"
+      },
+      {
+        "id": "o2",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "Los jugadores del equipo receptor deben estar en el orden de rotación; los del equipo que saca son libres de ocupar cualquier posición (dentro de su campo).",
+    "ruleReference": "Regla 7.4 (p. 25)",
+    "difficulty": "medium",
+    "tags": [
+      "posiciones",
+      "rotación"
+    ]
+  },
+  {
+    "id": "q-vb-rot-medium-08",
+    "sportId": "volleyball",
+    "topicId": "voleibol-rotacion-posiciones",
+    "testSetId": "voleibol-rotacion-posiciones-medium-t1",
+    "type": "singleChoice",
+    "prompt": "¿Quién comprueba, al comienzo de cada set, que las posiciones en la cancha coinciden con la ficha de posiciones?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "El segundo árbitro"
+      },
+      {
+        "id": "o2",
+        "text": "El anotador"
+      },
+      {
+        "id": "o3",
+        "text": "El primer árbitro"
+      },
+      {
+        "id": "o4",
+        "text": "El capitán en juego"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "Al comienzo de cada set, en los cambios de campo del set decisivo y cuando sea necesario, el 2.º árbitro verifica las posiciones.",
+    "ruleReference": "Regla 24.3.1 (p. 54)",
+    "difficulty": "medium",
+    "tags": [
+      "árbitros",
+      "formación inicial"
+    ]
+  },
+  {
+    "id": "q-vb-rot-medium-09",
+    "sportId": "volleyball",
+    "topicId": "voleibol-rotacion-posiciones",
+    "testSetId": "voleibol-rotacion-posiciones-medium-t1",
+    "type": "singleChoice",
+    "prompt": "Antes de comenzar el set se descubre que la posición de un jugador no coincide con la ficha. ¿Qué se hace?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Se rectifica según la ficha, sin sanción"
+      },
+      {
+        "id": "o2",
+        "text": "Punto para el adversario"
+      },
+      {
+        "id": "o3",
+        "text": "Amonestación por demora"
+      },
+      {
+        "id": "o4",
+        "text": "Castigo por demora"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "Si la discrepancia se descubre antes de comenzar el set, la posición se rectifica según la ficha y no hay sanción.",
+    "ruleReference": "Regla 7.3.5.1 (p. 24)",
+    "difficulty": "medium",
+    "tags": [
+      "formación inicial"
+    ]
+  },
+  {
+    "id": "q-vb-rot-medium-10",
+    "sportId": "volleyball",
+    "topicId": "voleibol-rotacion-posiciones",
+    "testSetId": "voleibol-rotacion-posiciones-medium-t1",
+    "type": "singleChoice",
+    "prompt": "Una vez entregada la ficha de posiciones, ¿cómo puede cambiarse la formación inicial?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Solo mediante una sustitución regular"
+      },
+      {
+        "id": "o2",
+        "text": "Con permiso del capitán"
+      },
+      {
+        "id": "o3",
+        "text": "Avisando al anotador"
+      },
+      {
+        "id": "o4",
+        "text": "No puede cambiarse bajo ningún concepto"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "Entregada la ficha, ningún cambio en la formación inicial puede autorizarse sin una sustitución regular.",
+    "ruleReference": "Regla 7.3.4 (p. 24)",
+    "difficulty": "medium",
+    "tags": [
+      "formación inicial",
+      "sustituciones"
+    ]
+  },
+  {
+    "id": "q-vb-rot-hard-01",
+    "sportId": "volleyball",
+    "topicId": "voleibol-rotacion-posiciones",
+    "testSetId": "voleibol-rotacion-posiciones-hard-t1",
+    "type": "singleChoice",
+    "prompt": "Un zaguero tiene los pies exactamente a la misma altura que el pie más adelantado de su delantero correspondiente. ¿Es correcto?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "No: es falta de posición"
+      },
+      {
+        "id": "o2",
+        "text": "Sí: basta con estar a la misma altura"
+      },
+      {
+        "id": "o3",
+        "text": "No: debe estar un metro más atrás"
+      },
+      {
+        "id": "o4",
+        "text": "Solo es correcto en la posición 6"
+      }
+    ],
+    "correctOptionIDs": [
+      "o2"
+    ],
+    "explanation": "Cada zaguero debe estar a la misma altura o tener al menos una parte de un pie más lejos de la línea central que el pie de adelante de su delantero.",
+    "ruleReference": "Regla 7.4.3.1 (p. 25) y Diagrama 4",
+    "difficulty": "hard",
+    "tags": [
+      "posiciones",
+      "pies"
+    ]
+  },
+  {
+    "id": "q-vb-rot-hard-02",
+    "sportId": "volleyball",
+    "topicId": "voleibol-rotacion-posiciones",
+    "testSetId": "voleibol-rotacion-posiciones-hard-t1",
+    "type": "singleChoice",
+    "prompt": "En la recepción, un delantero centro tiene ambos pies completamente más cerca de la línea lateral derecha que los pies del delantero derecho en el golpe de saque. ¿Qué ocurre?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Falta de saque"
+      },
+      {
+        "id": "o2",
+        "text": "No hay falta: la posición se mide por el tronco"
+      },
+      {
+        "id": "o3",
+        "text": "Falta de posición del equipo receptor"
+      },
+      {
+        "id": "o4",
+        "text": "Falta de rotación"
+      }
+    ],
+    "correctOptionIDs": [
+      "o3"
+    ],
+    "explanation": "El orden lateral debe respetarse según la posición de los pies; si no, el equipo comete falta de posición.",
+    "ruleReference": "Reglas 7.4.3.2 y 7.5.1 (pp. 25-26)",
+    "difficulty": "hard",
+    "tags": [
+      "posiciones",
+      "faltas"
+    ]
+  },
+  {
+    "id": "q-vb-rot-hard-03",
+    "sportId": "volleyball",
+    "topicId": "voleibol-rotacion-posiciones",
+    "testSetId": "voleibol-rotacion-posiciones-hard-t1",
+    "type": "singleChoice",
+    "prompt": "La falta de rotación solo se descubre una vez completada la jugada que empezó con ella. ¿Cuántos puntos se adjudican al adversario?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Solo uno, sea cual sea el resultado de la jugada"
+      },
+      {
+        "id": "o2",
+        "text": "Dos: uno por la jugada y otro por la falta"
+      },
+      {
+        "id": "o3",
+        "text": "Los que decida el primer árbitro"
+      },
+      {
+        "id": "o4",
+        "text": "Ninguno: se repite la jugada"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "Si la falta se determina después de completarse la jugada, solo se adjudica un punto al adversario independientemente del resultado de la jugada.",
+    "ruleReference": "Regla 7.7.1.1 (p. 26)",
+    "difficulty": "hard",
+    "tags": [
+      "rotación",
+      "faltas"
+    ]
+  },
+  {
+    "id": "q-vb-rot-hard-04",
+    "sportId": "volleyball",
+    "topicId": "voleibol-rotacion-posiciones",
+    "testSetId": "voleibol-rotacion-posiciones-hard-t1",
+    "type": "singleChoice",
+    "prompt": "No se puede determinar el momento exacto en que se cometió una falta de rotación. ¿Qué se aplica?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Un punto y el saque para el adversario, sin cancelar puntos"
+      },
+      {
+        "id": "o2",
+        "text": "Se repite la jugada"
+      },
+      {
+        "id": "o3",
+        "text": "Se anula el set"
+      },
+      {
+        "id": "o4",
+        "text": "Se cancelan todos los puntos del set"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "Si el momento no puede determinarse, no hay cancelación de puntos y la única sanción es un punto y el saque para el adversario.",
+    "ruleReference": "Regla 7.7.2 (p. 26)",
+    "difficulty": "hard",
+    "tags": [
+      "rotación",
+      "faltas"
+    ]
+  },
+  {
+    "id": "q-vb-rot-hard-05",
+    "sportId": "volleyball",
+    "topicId": "voleibol-rotacion-posiciones",
+    "testSetId": "voleibol-rotacion-posiciones-hard-t1",
+    "type": "singleChoice",
+    "prompt": "Se encuentra en la cancha a un jugador que no está en la lista de jugadores del equipo. ¿Qué pierde el equipo infractor?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "El partido completo"
+      },
+      {
+        "id": "o2",
+        "text": "Únicamente el derecho a sacar"
+      },
+      {
+        "id": "o3",
+        "text": "Todos los puntos y/o sets ganados desde que ese jugador entró"
+      },
+      {
+        "id": "o4",
+        "text": "Solo el último punto"
+      }
+    ],
+    "correctOptionIDs": [
+      "o3"
+    ],
+    "explanation": "El adversario conserva sus puntos y recibe un punto y el saque; el equipo en falta pierde los puntos y/o sets (0-25 si fuera necesario) desde la entrada del jugador no registrado y debe presentar una nueva ficha.",
+    "ruleReference": "Regla 7.3.5.4 (p. 25)",
+    "difficulty": "hard",
+    "tags": [
+      "formación inicial",
+      "jugador no registrado"
+    ]
+  },
+  {
+    "id": "q-vb-rot-hard-06",
+    "sportId": "volleyball",
+    "topicId": "voleibol-rotacion-posiciones",
+    "testSetId": "voleibol-rotacion-posiciones-hard-t1",
+    "type": "singleChoice",
+    "prompt": "Una discrepancia entre las posiciones en el campo y la ficha se descubre tarde. ¿Qué se hace?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Se corrige la posición, el adversario recibe punto y saque y se cancelan los puntos del equipo en falta desde la falta"
+      },
+      {
+        "id": "o2",
+        "text": "Se anulan los puntos de ambos equipos"
+      },
+      {
+        "id": "o3",
+        "text": "Solo se corrige la posición"
+      },
+      {
+        "id": "o4",
+        "text": "Se repite la jugada"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "El equipo en falta se coloca en las posiciones correctas; los puntos del adversario siguen válidos, este recibe un punto y el saque, y se cancelan los puntos del equipo en falta desde el momento de la falta.",
+    "ruleReference": "Regla 7.3.5 (último párrafo, p. 24)",
+    "difficulty": "hard",
+    "tags": [
+      "formación inicial",
+      "faltas"
+    ]
+  },
+  {
+    "id": "q-vb-rot-hard-07",
+    "sportId": "volleyball",
+    "topicId": "voleibol-rotacion-posiciones",
+    "testSetId": "voleibol-rotacion-posiciones-hard-t1",
+    "type": "singleChoice",
+    "prompt": "¿A qué jugadores puede reemplazar el Líbero?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "A cualquier jugador del equipo"
+      },
+      {
+        "id": "o2",
+        "text": "Solo al zaguero central"
+      },
+      {
+        "id": "o3",
+        "text": "A cualquier jugador que esté en posición de zaguero"
+      },
+      {
+        "id": "o4",
+        "text": "Solo a los delanteros"
+      }
+    ],
+    "correctOptionIDs": [
+      "o3"
+    ],
+    "explanation": "Se permite al Líbero reemplazar a cualquier jugador en posición de zaguero.",
+    "ruleReference": "Regla 19.3.1.1 (p. 42)",
+    "difficulty": "hard",
+    "tags": [
+      "líbero",
+      "posiciones"
+    ]
+  },
+  {
+    "id": "q-vb-rot-hard-08",
+    "sportId": "volleyball",
+    "topicId": "voleibol-rotacion-posiciones",
+    "testSetId": "voleibol-rotacion-posiciones-hard-t1",
+    "type": "singleChoice",
+    "prompt": "En el set decisivo, cuando el equipo que lidera alcanza los 8 puntos, ¿cómo se realiza el cambio de campo?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Reiniciando el marcador"
+      },
+      {
+        "id": "o2",
+        "text": "Rotando todos los jugadores una posición"
+      },
+      {
+        "id": "o3",
+        "text": "Sin demora y manteniendo los jugadores en las mismas posiciones"
+      },
+      {
+        "id": "o4",
+        "text": "Tras un descanso de 3 minutos"
+      }
+    ],
+    "correctOptionIDs": [
+      "o3"
+    ],
+    "explanation": "En el set decisivo, al llegar el equipo líder a 8 puntos, ambos equipos cambian de campo sin demora manteniendo las posiciones.",
+    "ruleReference": "Regla 18.2.2 (p. 41)",
+    "difficulty": "hard",
+    "tags": [
+      "set decisivo",
+      "posiciones"
+    ]
+  },
+  {
+    "id": "q-vb-rot-hard-09",
+    "sportId": "volleyball",
+    "topicId": "voleibol-rotacion-posiciones",
+    "testSetId": "voleibol-rotacion-posiciones-hard-t1",
+    "type": "singleChoice",
+    "prompt": "Un jugador entra en la cancha mediante una sustitución ilegal y el juego se reanuda. ¿Cómo se considera?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Como falta de posición con las consecuencias de una sustitución ilegal"
+      },
+      {
+        "id": "o2",
+        "text": "Como conducta incorrecta"
+      },
+      {
+        "id": "o3",
+        "text": "Como falta de rotación"
+      },
+      {
+        "id": "o4",
+        "text": "No se sanciona si el anotador no avisa"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "Se cuenta como falta de posición con las consecuencias de una sustitución ilegal.",
+    "ruleReference": "Regla 7.5.1 (p. 26)",
+    "difficulty": "hard",
+    "tags": [
+      "posiciones",
+      "sustituciones"
+    ]
+  },
+  {
+    "id": "q-vb-rot-hard-10",
+    "sportId": "volleyball",
+    "topicId": "voleibol-rotacion-posiciones",
+    "testSetId": "voleibol-rotacion-posiciones-hard-t1",
+    "type": "singleChoice",
+    "prompt": "¿Quién controla el orden de saque y señala el error inmediatamente después del golpe de saque?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "El segundo árbitro"
+      },
+      {
+        "id": "o2",
+        "text": "El anotador"
+      },
+      {
+        "id": "o3",
+        "text": "El juez de línea"
+      },
+      {
+        "id": "o4",
+        "text": "El primer árbitro"
+      }
+    ],
+    "correctOptionIDs": [
+      "o2"
+    ],
+    "explanation": "El anotador controla el orden de saque; ante una falta de rotación detiene el juego con el timbre.",
+    "ruleReference": "Reglas 27.2.2.2 y 7.7.1.1 (pp. 56 y 26)",
+    "difficulty": "hard",
+    "tags": [
+      "rotación",
+      "anotador"
+    ]
+  },
+  {
+    "id": "q-vb-toq-easy-01",
+    "sportId": "volleyball",
+    "topicId": "voleibol-toques",
+    "testSetId": "voleibol-toques-easy-t1",
+    "type": "singleChoice",
+    "prompt": "¿Cuántos toques como máximo tiene un equipo para devolver el balón (además del bloqueo)?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Dos"
+      },
+      {
+        "id": "o2",
+        "text": "Tres"
+      },
+      {
+        "id": "o3",
+        "text": "Cuatro"
+      },
+      {
+        "id": "o4",
+        "text": "Cinco"
+      }
+    ],
+    "correctOptionIDs": [
+      "o2"
+    ],
+    "explanation": "Cada equipo tiene derecho a un máximo de tres toques, además del bloqueo; si usa más comete 'cuatro toques'.",
+    "ruleReference": "Regla 9.1 (p. 28)",
+    "difficulty": "easy",
+    "tags": [
+      "toques"
+    ]
+  },
+  {
+    "id": "q-vb-toq-easy-02",
+    "sportId": "volleyball",
+    "topicId": "voleibol-toques",
+    "testSetId": "voleibol-toques-easy-t1",
+    "type": "trueFalse",
+    "prompt": "El toque de bloqueo cuenta como uno de los tres toques del equipo.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Verdadero"
+      },
+      {
+        "id": "o2",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionIDs": [
+      "o2"
+    ],
+    "explanation": "El toque de bloqueo no cuenta como toque del equipo: tras él, el equipo tiene derecho a tres toques.",
+    "ruleReference": "Regla 14.4.1 (p. 35)",
+    "difficulty": "easy",
+    "tags": [
+      "toques",
+      "bloqueo"
+    ]
+  },
+  {
+    "id": "q-vb-toq-easy-03",
+    "sportId": "volleyball",
+    "topicId": "voleibol-toques",
+    "testSetId": "voleibol-toques-easy-t1",
+    "type": "singleChoice",
+    "prompt": "Un jugador golpea el balón dos veces consecutivas. ¿Qué falta comete?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Cuatro toques"
+      },
+      {
+        "id": "o2",
+        "text": "Doble golpe"
+      },
+      {
+        "id": "o3",
+        "text": "Retención"
+      },
+      {
+        "id": "o4",
+        "text": "Toque asistido"
+      }
+    ],
+    "correctOptionIDs": [
+      "o2"
+    ],
+    "explanation": "Doble golpe: un jugador golpea el balón dos veces seguidas o el balón toca sucesivamente varias partes de su cuerpo.",
+    "ruleReference": "Regla 9.3.4 (p. 29)",
+    "difficulty": "easy",
+    "tags": [
+      "toques",
+      "faltas"
+    ]
+  },
+  {
+    "id": "q-vb-toq-easy-04",
+    "sportId": "volleyball",
+    "topicId": "voleibol-toques",
+    "testSetId": "voleibol-toques-easy-t1",
+    "type": "trueFalse",
+    "prompt": "El balón puede tocar cualquier parte del cuerpo.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Verdadero"
+      },
+      {
+        "id": "o2",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "Según el reglamento, el balón puede tocar cualquier parte del cuerpo (respetando la regla de contactos simultáneos).",
+    "ruleReference": "Regla 9.2.1 (p. 28)",
+    "difficulty": "easy",
+    "tags": [
+      "toques"
+    ]
+  },
+  {
+    "id": "q-vb-toq-easy-05",
+    "sportId": "volleyball",
+    "topicId": "voleibol-toques",
+    "testSetId": "voleibol-toques-easy-t1",
+    "type": "singleChoice",
+    "prompt": "¿Cómo se llama la falta cuando el balón es retenido o acompañado y no rebota del toque?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Doble golpe"
+      },
+      {
+        "id": "o2",
+        "text": "Retención"
+      },
+      {
+        "id": "o3",
+        "text": "Cuatro toques"
+      },
+      {
+        "id": "o4",
+        "text": "Toque asistido"
+      }
+    ],
+    "correctOptionIDs": [
+      "o2"
+    ],
+    "explanation": "Retención: el balón es retenido y/o acompañado/conducido; no rebota del toque.",
+    "ruleReference": "Regla 9.3.3 (p. 29)",
+    "difficulty": "easy",
+    "tags": [
+      "toques",
+      "faltas"
+    ]
+  },
+  {
+    "id": "q-vb-toq-easy-06",
+    "sportId": "volleyball",
+    "topicId": "voleibol-toques",
+    "testSetId": "voleibol-toques-easy-t1",
+    "type": "trueFalse",
+    "prompt": "Un jugador puede golpear el balón dos veces consecutivas en cualquier jugada.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Verdadero"
+      },
+      {
+        "id": "o2",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionIDs": [
+      "o2"
+    ],
+    "explanation": "Un jugador no puede golpear el balón dos veces seguidas, salvo las excepciones del bloqueo y del primer toque del equipo.",
+    "ruleReference": "Regla 9.1.1 (p. 28)",
+    "difficulty": "easy",
+    "tags": [
+      "toques"
+    ]
+  },
+  {
+    "id": "q-vb-toq-easy-07",
+    "sportId": "volleyball",
+    "topicId": "voleibol-toques",
+    "testSetId": "voleibol-toques-easy-t1",
+    "type": "singleChoice",
+    "prompt": "¿Qué señal usa el árbitro para indicar cuatro toques?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Levantar cuatro dedos, desplegados entre sí"
+      },
+      {
+        "id": "o2",
+        "text": "Levantar dos dedos, desplegados entre sí"
+      },
+      {
+        "id": "o3",
+        "text": "Mano abierta hacia abajo"
+      },
+      {
+        "id": "o4",
+        "text": "Levantar 8 dedos, desplegados entre sí"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "La señal n.º 18 (cuatro toques) es levantar cuatro dedos desplegados.",
+    "ruleReference": "Regla 9.3.1 y Diagrama 11 (18) (pp. 29 y 77)",
+    "difficulty": "easy",
+    "tags": [
+      "toques",
+      "señales"
+    ]
+  },
+  {
+    "id": "q-vb-toq-easy-08",
+    "sportId": "volleyball",
+    "topicId": "voleibol-toques",
+    "testSetId": "voleibol-toques-easy-t1",
+    "type": "singleChoice",
+    "prompt": "¿Qué señal indica un doble golpe?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Levantar dos dedos, desplegados entre sí"
+      },
+      {
+        "id": "o2",
+        "text": "Levantar cuatro dedos, desplegados entre sí"
+      },
+      {
+        "id": "o3",
+        "text": "Hacer un movimiento circular con el dedo índice"
+      },
+      {
+        "id": "o4",
+        "text": "Levantar ambos pulgares"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "La señal n.º 17 (doble golpe) es levantar dos dedos desplegados.",
+    "ruleReference": "Regla 9.3.4 y Diagrama 11 (17) (pp. 29 y 77)",
+    "difficulty": "easy",
+    "tags": [
+      "toques",
+      "señales"
+    ]
+  },
+  {
+    "id": "q-vb-toq-easy-09",
+    "sportId": "volleyball",
+    "topicId": "voleibol-toques",
+    "testSetId": "voleibol-toques-easy-t1",
+    "type": "singleChoice",
+    "prompt": "¿Qué señal indica una retención?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Cruzar los antebrazos delante del pecho"
+      },
+      {
+        "id": "o2",
+        "text": "Colocar una mano por encima de la red, palma hacia abajo"
+      },
+      {
+        "id": "o3",
+        "text": "Levantar ambos brazos verticalmente con las palmas hacia delante"
+      },
+      {
+        "id": "o4",
+        "text": "Levantar el antebrazo lentamente, con la palma de la mano hacia arriba"
+      }
+    ],
+    "correctOptionIDs": [
+      "o4"
+    ],
+    "explanation": "La señal n.º 16 (retención) es levantar el antebrazo lentamente con la palma hacia arriba.",
+    "ruleReference": "Regla 9.3.3 y Diagrama 11 (16) (pp. 29 y 77)",
+    "difficulty": "easy",
+    "tags": [
+      "toques",
+      "señales"
+    ]
+  },
+  {
+    "id": "q-vb-toq-easy-10",
+    "sportId": "volleyball",
+    "topicId": "voleibol-toques",
+    "testSetId": "voleibol-toques-easy-t1",
+    "type": "trueFalse",
+    "prompt": "Un balón que cruza la red puede tocarla.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Verdadero"
+      },
+      {
+        "id": "o2",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "Un balón que cruza la red puede tocarla, siempre que lo haga por el espacio de paso.",
+    "ruleReference": "Regla 10.2 (p. 30)",
+    "difficulty": "easy",
+    "tags": [
+      "red",
+      "balón"
+    ]
+  },
+  {
+    "id": "q-vb-toq-medium-01",
+    "sportId": "volleyball",
+    "topicId": "voleibol-toques",
+    "testSetId": "voleibol-toques-medium-t1",
+    "type": "singleChoice",
+    "prompt": "Dos compañeros tocan el balón a la vez (sin tratarse de un bloqueo). ¿Cuántos toques se cuentan?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Tres"
+      },
+      {
+        "id": "o2",
+        "text": "Uno"
+      },
+      {
+        "id": "o3",
+        "text": "Dos toques"
+      },
+      {
+        "id": "o4",
+        "text": "Ninguno"
+      }
+    ],
+    "correctOptionIDs": [
+      "o3"
+    ],
+    "explanation": "Cuando dos (tres) compañeros tocan el balón simultáneamente se cuentan dos (tres) toques, salvo en el bloqueo.",
+    "ruleReference": "Regla 9.1.2.1 (p. 28)",
+    "difficulty": "medium",
+    "tags": [
+      "toques",
+      "simultáneos"
+    ]
+  },
+  {
+    "id": "q-vb-toq-medium-02",
+    "sportId": "volleyball",
+    "topicId": "voleibol-toques",
+    "testSetId": "voleibol-toques-medium-t1",
+    "type": "singleChoice",
+    "prompt": "Dos adversarios tocan simultáneamente el balón por encima de la red y este sigue en juego. ¿Qué derecho tiene el equipo receptor?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "A repetir la jugada"
+      },
+      {
+        "id": "o2",
+        "text": "A dos toques"
+      },
+      {
+        "id": "o3",
+        "text": "A otros tres toques"
+      },
+      {
+        "id": "o4",
+        "text": "A un solo toque"
+      }
+    ],
+    "correctOptionIDs": [
+      "o3"
+    ],
+    "explanation": "Si dos adversarios tocan a la vez sobre la red y el balón continúa en juego, el equipo receptor tiene derecho a otros tres toques.",
+    "ruleReference": "Regla 9.1.2.2 (p. 28)",
+    "difficulty": "medium",
+    "tags": [
+      "toques",
+      "simultáneos"
+    ]
+  },
+  {
+    "id": "q-vb-toq-medium-03",
+    "sportId": "volleyball",
+    "topicId": "voleibol-toques",
+    "testSetId": "voleibol-toques-medium-t1",
+    "type": "trueFalse",
+    "prompt": "En el primer toque del equipo el balón puede contactar sucesivamente con varias partes del cuerpo, siempre que sea en una misma acción.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Verdadero"
+      },
+      {
+        "id": "o2",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "Es una excepción a la regla de contactos simultáneos: se permite en el primer toque del equipo.",
+    "ruleReference": "Regla 9.2.3.2 (p. 29)",
+    "difficulty": "medium",
+    "tags": [
+      "toques",
+      "primer toque"
+    ]
+  },
+  {
+    "id": "q-vb-toq-medium-04",
+    "sportId": "volleyball",
+    "topicId": "voleibol-toques",
+    "testSetId": "voleibol-toques-medium-t1",
+    "type": "singleChoice",
+    "prompt": "Un jugador se apoya en un compañero para golpear el balón dentro del área de juego. ¿Qué falta es?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Doble golpe"
+      },
+      {
+        "id": "o2",
+        "text": "Interferencia en la red"
+      },
+      {
+        "id": "o3",
+        "text": "Toque asistido"
+      },
+      {
+        "id": "o4",
+        "text": "Retención"
+      }
+    ],
+    "correctOptionIDs": [
+      "o3"
+    ],
+    "explanation": "Toque asistido: apoyarse en un compañero o en una estructura/objeto para golpear el balón dentro del área de juego.",
+    "ruleReference": "Reglas 9.1.3 y 9.3.2 (pp. 28-29)",
+    "difficulty": "medium",
+    "tags": [
+      "toques",
+      "faltas"
+    ]
+  },
+  {
+    "id": "q-vb-toq-medium-05",
+    "sportId": "volleyball",
+    "topicId": "voleibol-toques",
+    "testSetId": "voleibol-toques-medium-t1",
+    "type": "trueFalse",
+    "prompt": "Un jugador que está a punto de tocar la red o cruzar la línea central puede ser detenido o rescatado por un compañero.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Verdadero"
+      },
+      {
+        "id": "o2",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "Es la excepción al toque asistido: un jugador a punto de cometer una falta puede ser detenido o rescatado por un compañero.",
+    "ruleReference": "Regla 9.1.3 (p. 28)",
+    "difficulty": "medium",
+    "tags": [
+      "toques",
+      "toque asistido"
+    ]
+  },
+  {
+    "id": "q-vb-toq-medium-06",
+    "sportId": "volleyball",
+    "topicId": "voleibol-toques",
+    "testSetId": "voleibol-toques-medium-t1",
+    "type": "singleChoice",
+    "prompt": "Un balón enviado a la red, ¿cuándo puede recuperarse?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Solo si era el primer toque"
+      },
+      {
+        "id": "o2",
+        "text": "Solo con un toque de bloqueo"
+      },
+      {
+        "id": "o3",
+        "text": "Nunca"
+      },
+      {
+        "id": "o4",
+        "text": "Dentro del límite de los tres toques del equipo"
+      }
+    ],
+    "correctOptionIDs": [
+      "o4"
+    ],
+    "explanation": "Un balón enviado a la red puede ser recuperado dentro del límite de los tres toques del equipo.",
+    "ruleReference": "Regla 10.3.1 (p. 30)",
+    "difficulty": "medium",
+    "tags": [
+      "red",
+      "toques"
+    ]
+  },
+  {
+    "id": "q-vb-toq-medium-07",
+    "sportId": "volleyball",
+    "topicId": "voleibol-toques",
+    "testSetId": "voleibol-toques-medium-t1",
+    "type": "singleChoice",
+    "prompt": "El balón rompe la malla de la red o la tira. ¿Qué se hace?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Falta del equipo que golpeó el balón"
+      },
+      {
+        "id": "o2",
+        "text": "Punto para el equipo que defendía"
+      },
+      {
+        "id": "o3",
+        "text": "Punto para el equipo que envió el balón"
+      },
+      {
+        "id": "o4",
+        "text": "La jugada se anula y se repite"
+      }
+    ],
+    "correctOptionIDs": [
+      "o4"
+    ],
+    "explanation": "Si el balón rompe las mallas de la red o la tira, la jugada se anula y se repite.",
+    "ruleReference": "Regla 10.3.2 (p. 30)",
+    "difficulty": "medium",
+    "tags": [
+      "red"
+    ]
+  },
+  {
+    "id": "q-vb-toq-medium-08",
+    "sportId": "volleyball",
+    "topicId": "voleibol-toques",
+    "testSetId": "voleibol-toques-medium-t1",
+    "type": "singleChoice",
+    "prompt": "¿Qué delimita lateralmente el espacio de paso?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Las líneas laterales"
+      },
+      {
+        "id": "o2",
+        "text": "Los postes"
+      },
+      {
+        "id": "o3",
+        "text": "Las bandas laterales de la red"
+      },
+      {
+        "id": "o4",
+        "text": "Las antenas y sus prolongaciones imaginarias"
+      }
+    ],
+    "correctOptionIDs": [
+      "o4"
+    ],
+    "explanation": "El espacio de paso está delimitado abajo por el borde superior de la red, a los lados por las antenas y sus prolongaciones, y arriba por el techo.",
+    "ruleReference": "Regla 10.1.1.2 (p. 29)",
+    "difficulty": "medium",
+    "tags": [
+      "red",
+      "espacio de paso"
+    ]
+  },
+  {
+    "id": "q-vb-toq-medium-09",
+    "sportId": "volleyball",
+    "topicId": "voleibol-toques",
+    "testSetId": "voleibol-toques-medium-t1",
+    "type": "trueFalse",
+    "prompt": "Después de un toque de bloqueo, el primer contacto puede realizarlo cualquier jugador, incluso el que bloqueó.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Verdadero"
+      },
+      {
+        "id": "o2",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "El primer contacto tras el bloqueo puede hacerlo cualquier jugador, incluso quien tocó el balón en el bloqueo.",
+    "ruleReference": "Regla 14.4.2 (p. 35)",
+    "difficulty": "medium",
+    "tags": [
+      "bloqueo",
+      "toques"
+    ]
+  },
+  {
+    "id": "q-vb-toq-medium-10",
+    "sportId": "volleyball",
+    "topicId": "voleibol-toques",
+    "testSetId": "voleibol-toques-medium-t1",
+    "type": "singleChoice",
+    "prompt": "¿Qué árbitro decide principalmente sobre las faltas en el toque del balón?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "El primer árbitro"
+      },
+      {
+        "id": "o2",
+        "text": "El juez de línea"
+      },
+      {
+        "id": "o3",
+        "text": "El anotador"
+      },
+      {
+        "id": "o4",
+        "text": "El segundo árbitro"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "El 1.er árbitro decide sobre las faltas en el toque del balón (apartado b).",
+    "ruleReference": "Regla 23.3.2.3 b (p. 52)",
+    "difficulty": "medium",
+    "tags": [
+      "árbitros",
+      "faltas"
+    ]
+  },
+  {
+    "id": "q-vb-toq-hard-01",
+    "sportId": "volleyball",
+    "topicId": "voleibol-toques",
+    "testSetId": "voleibol-toques-hard-t1",
+    "type": "singleChoice",
+    "prompt": "Un jugador toca el balón en un bloqueo y, sin que nadie más lo toque, vuelve a tocarlo como primer contacto del equipo tras el bloqueo. ¿Es falta?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Sí, retención"
+      },
+      {
+        "id": "o2",
+        "text": "No: el primer contacto tras el bloqueo puede hacerlo cualquiera, incluso quien bloqueó"
+      },
+      {
+        "id": "o3",
+        "text": "Sí, cuatro toques"
+      },
+      {
+        "id": "o4",
+        "text": "Sí, doble golpe"
+      }
+    ],
+    "correctOptionIDs": [
+      "o2"
+    ],
+    "explanation": "Excepción expresa a la regla de toques consecutivos: el toque de bloqueo no cuenta como toque del equipo.",
+    "ruleReference": "Reglas 14.4.2 y 9.1.1 (pp. 35 y 28)",
+    "difficulty": "hard",
+    "tags": [
+      "bloqueo",
+      "toques"
+    ]
+  },
+  {
+    "id": "q-vb-toq-hard-02",
+    "sportId": "volleyball",
+    "topicId": "voleibol-toques",
+    "testSetId": "voleibol-toques-hard-t1",
+    "type": "singleChoice",
+    "prompt": "Un bloqueador toca el balón dos veces seguidas, de forma rápida y continua, en una misma acción de bloqueo. ¿Qué se sanciona?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Nada: son contactos permitidos en el bloqueo"
+      },
+      {
+        "id": "o2",
+        "text": "Retención"
+      },
+      {
+        "id": "o3",
+        "text": "Doble golpe"
+      },
+      {
+        "id": "o4",
+        "text": "Cuatro toques"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "Durante el bloqueo se permiten contactos consecutivos entre uno o más jugadores siempre que ocurran en una misma acción.",
+    "ruleReference": "Reglas 14.2 y 9.2.3.1 (pp. 35 y 29)",
+    "difficulty": "hard",
+    "tags": [
+      "bloqueo",
+      "toques"
+    ]
+  },
+  {
+    "id": "q-vb-toq-hard-03",
+    "sportId": "volleyball",
+    "topicId": "voleibol-toques",
+    "testSetId": "voleibol-toques-hard-t1",
+    "type": "singleChoice",
+    "prompt": "El balón del primer toque del equipo cruza hacia la zona libre adversaria por el espacio exterior. ¿Puede recuperarse?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Sí, sin tocar el campo adversario y volviendo a cruzar por el espacio exterior de su lado"
+      },
+      {
+        "id": "o2",
+        "text": "Sí, aunque el jugador pise el campo rival"
+      },
+      {
+        "id": "o3",
+        "text": "Sí, pero solo con un bloqueo"
+      },
+      {
+        "id": "o4",
+        "text": "No, es balón fuera en cuanto cruza"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "Puede recuperarse dentro de los toques del equipo si el jugador no toca el campo adversario y el balón cruza de nuevo el plano por el espacio exterior del mismo lado.",
+    "ruleReference": "Regla 10.1.2 (p. 29)",
+    "difficulty": "hard",
+    "tags": [
+      "espacio exterior",
+      "toques"
+    ]
+  },
+  {
+    "id": "q-vb-toq-hard-04",
+    "sportId": "volleyball",
+    "topicId": "voleibol-toques",
+    "testSetId": "voleibol-toques-hard-t1",
+    "type": "singleChoice",
+    "prompt": "El segundo o tercer toque envía el balón a la zona libre adversaria a través del espacio exterior. ¿Cómo se juzga?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Es falta de cuatro toques"
+      },
+      {
+        "id": "o2",
+        "text": "Se repite la jugada"
+      },
+      {
+        "id": "o3",
+        "text": "Como balón 'fuera' en el momento de cruzar el plano de la red"
+      },
+      {
+        "id": "o4",
+        "text": "Puede recuperarse igual que el primer toque"
+      }
+    ],
+    "correctOptionIDs": [
+      "o3"
+    ],
+    "explanation": "Solo el balón del primer toque puede recuperarse; el de segundo o tercer toque se juzga 'fuera' al cruzar el plano de la red.",
+    "ruleReference": "Regla 10.1.2.3 (p. 29)",
+    "difficulty": "hard",
+    "tags": [
+      "espacio exterior",
+      "toques"
+    ]
+  },
+  {
+    "id": "q-vb-toq-hard-05",
+    "sportId": "volleyball",
+    "topicId": "voleibol-toques",
+    "testSetId": "voleibol-toques-hard-t1",
+    "type": "singleChoice",
+    "prompt": "Contactos simultáneos de dos adversarios sobre la red originan un contacto extendido con el balón. ¿Qué se hace?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Punto para el equipo del lado donde acaba"
+      },
+      {
+        "id": "o2",
+        "text": "Retención del equipo que lo completa"
+      },
+      {
+        "id": "o3",
+        "text": "El juego continúa, aunque el contacto se complete en el campo adversario"
+      },
+      {
+        "id": "o4",
+        "text": "Doble falta y repetición"
+      }
+    ],
+    "correctOptionIDs": [
+      "o3"
+    ],
+    "explanation": "Si los contactos simultáneos llevan a un contacto extendido, aun completado en el campo adversario, el juego continúa.",
+    "ruleReference": "Regla 9.1.2.3 (p. 28)",
+    "difficulty": "hard",
+    "tags": [
+      "toques",
+      "simultáneos"
+    ]
+  },
+  {
+    "id": "q-vb-toq-hard-06",
+    "sportId": "volleyball",
+    "topicId": "voleibol-toques",
+    "testSetId": "voleibol-toques-hard-t1",
+    "type": "singleChoice",
+    "prompt": "En el segundo toque del equipo, el balón toca sucesivamente el pecho y el brazo del jugador. ¿Qué falta se sanciona?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Cuatro toques"
+      },
+      {
+        "id": "o2",
+        "text": "Doble golpe"
+      },
+      {
+        "id": "o3",
+        "text": "Toque asistido"
+      },
+      {
+        "id": "o4",
+        "text": "Retención"
+      }
+    ],
+    "correctOptionIDs": [
+      "o2"
+    ],
+    "explanation": "Los contactos sucesivos solo se permiten en el primer toque del equipo y en el bloqueo; en el resto es doble golpe.",
+    "ruleReference": "Reglas 9.2.3 y 9.3.4 (p. 29)",
+    "difficulty": "hard",
+    "tags": [
+      "toques",
+      "faltas"
+    ]
+  },
+  {
+    "id": "q-vb-toq-hard-07",
+    "sportId": "volleyball",
+    "topicId": "voleibol-toques",
+    "testSetId": "voleibol-toques-hard-t1",
+    "type": "singleChoice",
+    "prompt": "El Líbero, dentro de su zona de frente, hace un pase de voleo con manos altas y dedos. ¿Qué restricción hay para el ataque?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Solo puede atacarlo un delantero"
+      },
+      {
+        "id": "o2",
+        "text": "Nadie puede completar el golpe de ataque con el balón por encima del borde superior de la red"
+      },
+      {
+        "id": "o3",
+        "text": "Solo puede atacarlo un zaguero"
+      },
+      {
+        "id": "o4",
+        "text": "No hay ninguna restricción"
+      }
+    ],
+    "correctOptionIDs": [
+      "o2"
+    ],
+    "explanation": "Si el pase de manos altas lo hace el Líbero en su zona de frente, el balón no puede atacarse por encima del borde superior de la red; desde fuera de la zona de frente sí puede atacarse libremente.",
+    "ruleReference": "Reglas 19.3.1.4 y 13.3.6 (pp. 43 y 34)",
+    "difficulty": "hard",
+    "tags": [
+      "líbero",
+      "ataque",
+      "toques"
+    ]
+  },
+  {
+    "id": "q-vb-toq-hard-08",
+    "sportId": "volleyball",
+    "topicId": "voleibol-toques",
+    "testSetId": "voleibol-toques-hard-t1",
+    "type": "singleChoice",
+    "prompt": "Durante el golpe de ataque, ¿cuándo está permitida la volcada (tipping)?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Solo si se golpea con el dorso de la mano"
+      },
+      {
+        "id": "o2",
+        "text": "Solo en el segundo toque"
+      },
+      {
+        "id": "o3",
+        "text": "Nunca está permitida"
+      },
+      {
+        "id": "o4",
+        "text": "Si el balón es golpeado limpiamente y no es retenido ni conducido"
+      }
+    ],
+    "correctOptionIDs": [
+      "o4"
+    ],
+    "explanation": "Durante el golpe de ataque se permite la volcada si el balón se golpea limpiamente y no es retenido o acompañado/conducido.",
+    "ruleReference": "Regla 13.1.2 (p. 33)",
+    "difficulty": "hard",
+    "tags": [
+      "ataque",
+      "toques"
+    ]
+  },
+  {
+    "id": "q-vb-toq-hard-09",
+    "sportId": "volleyball",
+    "topicId": "voleibol-toques",
+    "testSetId": "voleibol-toques-hard-t1",
+    "type": "singleChoice",
+    "prompt": "¿Cuál NO es un caso de 'primer golpe del equipo'?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "La recepción del saque"
+      },
+      {
+        "id": "o2",
+        "text": "El segundo contacto del equipo tras un pase de un compañero"
+      },
+      {
+        "id": "o3",
+        "text": "La recepción de un ataque del equipo adversario"
+      },
+      {
+        "id": "o4",
+        "text": "Jugar el balón que rebota del bloqueo propio"
+      }
+    ],
+    "correctOptionIDs": [
+      "o2"
+    ],
+    "explanation": "Los cuatro casos de primer golpe son: recepción del saque, recepción de un ataque adversario, balón que rebota del bloqueo propio y balón que rebota del bloqueo adversario.",
+    "ruleReference": "Definiciones: Primer golpe del equipo (p. 84) y regla 9.2.3.2",
+    "difficulty": "hard",
+    "tags": [
+      "toques",
+      "definiciones"
+    ]
+  },
+  {
+    "id": "q-vb-toq-hard-10",
+    "sportId": "volleyball",
+    "topicId": "voleibol-toques",
+    "testSetId": "voleibol-toques-hard-t1",
+    "type": "singleChoice",
+    "prompt": "¿Puede recuperarse un balón desde más allá de la propia zona libre y por encima de la mesa del anotador?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Sí, en toda su extensión"
+      },
+      {
+        "id": "o2",
+        "text": "Solo por la zona de saque"
+      },
+      {
+        "id": "o3",
+        "text": "Solo si no hay recogebalones"
+      },
+      {
+        "id": "o4",
+        "text": "No: sale del área de juego"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "El balón puede ser recuperado desde más allá de la propia zona libre y por sobre la mesa de anotación en su extensión completa.",
+    "ruleReference": "Regla 9 (p. 28)",
+    "difficulty": "hard",
+    "tags": [
+      "toques",
+      "zona libre"
+    ]
+  },
+  {
+    "id": "q-vb-fal-easy-01",
+    "sportId": "volleyball",
+    "topicId": "voleibol-faltas-sanciones",
+    "testSetId": "voleibol-faltas-sanciones-easy-t1",
+    "type": "singleChoice",
+    "prompt": "Si el equipo adversario comete una falta, ¿qué obtiene tu equipo?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Un punto"
+      },
+      {
+        "id": "o2",
+        "text": "Nada, si no hay silbato"
+      },
+      {
+        "id": "o3",
+        "text": "Una sustitución extra"
+      },
+      {
+        "id": "o4",
+        "text": "Un tiempo de descanso"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "Un equipo anota un punto cuando el adversario comete una falta o recibe un castigo.",
+    "ruleReference": "Regla 6.1.1.2 (p. 22)",
+    "difficulty": "easy",
+    "tags": [
+      "faltas",
+      "puntos"
+    ]
+  },
+  {
+    "id": "q-vb-fal-easy-02",
+    "sportId": "volleyball",
+    "topicId": "voleibol-faltas-sanciones",
+    "testSetId": "voleibol-faltas-sanciones-easy-t1",
+    "type": "trueFalse",
+    "prompt": "La primera conducta grosera de un miembro del equipo se sanciona con castigo: punto y saque para el adversario.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Verdadero"
+      },
+      {
+        "id": "o2",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "Castigo: la primera conducta grosera en el partido por cualquier miembro del equipo.",
+    "ruleReference": "Regla 21.3.1 (p. 47)",
+    "difficulty": "easy",
+    "tags": [
+      "sanciones",
+      "conducta"
+    ]
+  },
+  {
+    "id": "q-vb-fal-easy-03",
+    "sportId": "volleyball",
+    "topicId": "voleibol-faltas-sanciones",
+    "testSetId": "voleibol-faltas-sanciones-easy-t1",
+    "type": "singleChoice",
+    "prompt": "¿Qué tarjeta se muestra para un castigo?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "La roja"
+      },
+      {
+        "id": "o2",
+        "text": "La amarilla"
+      },
+      {
+        "id": "o3",
+        "text": "La roja y la amarilla por separado"
+      },
+      {
+        "id": "o4",
+        "text": "La roja y la amarilla juntas"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "Castigo: es sanción y se muestra la tarjeta roja.",
+    "ruleReference": "Regla 21.6 (p. 48)",
+    "difficulty": "easy",
+    "tags": [
+      "sanciones",
+      "tarjetas"
+    ]
+  },
+  {
+    "id": "q-vb-fal-easy-04",
+    "sportId": "volleyball",
+    "topicId": "voleibol-faltas-sanciones",
+    "testSetId": "voleibol-faltas-sanciones-easy-t1",
+    "type": "singleChoice",
+    "prompt": "¿Qué tarjeta se muestra para una amonestación por conducta incorrecta menor?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "La amarilla"
+      },
+      {
+        "id": "o2",
+        "text": "La roja y la amarilla juntas"
+      },
+      {
+        "id": "o3",
+        "text": "La roja"
+      },
+      {
+        "id": "o4",
+        "text": "Ninguna"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "La amonestación no es sanción: paso 1 advertencia verbal, paso 2 tarjeta amarilla.",
+    "ruleReference": "Reglas 21.1 y 21.6 (pp. 46 y 48)",
+    "difficulty": "easy",
+    "tags": [
+      "sanciones",
+      "tarjetas"
+    ]
+  },
+  {
+    "id": "q-vb-fal-easy-05",
+    "sportId": "volleyball",
+    "topicId": "voleibol-faltas-sanciones",
+    "testSetId": "voleibol-faltas-sanciones-easy-t1",
+    "type": "singleChoice",
+    "prompt": "¿Cómo se muestran las tarjetas en una expulsión?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "La roja y la amarilla por separado"
+      },
+      {
+        "id": "o2",
+        "text": "Solo la amarilla"
+      },
+      {
+        "id": "o3",
+        "text": "Solo la roja"
+      },
+      {
+        "id": "o4",
+        "text": "La roja y la amarilla juntas"
+      }
+    ],
+    "correctOptionIDs": [
+      "o4"
+    ],
+    "explanation": "Expulsión: se muestran las tarjetas roja y amarilla juntas.",
+    "ruleReference": "Regla 21.6 (p. 48)",
+    "difficulty": "easy",
+    "tags": [
+      "sanciones",
+      "tarjetas"
+    ]
+  },
+  {
+    "id": "q-vb-fal-easy-06",
+    "sportId": "volleyball",
+    "topicId": "voleibol-faltas-sanciones",
+    "testSetId": "voleibol-faltas-sanciones-easy-t1",
+    "type": "singleChoice",
+    "prompt": "¿Cómo se muestran las tarjetas en una descalificación?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "La roja y la amarilla juntas"
+      },
+      {
+        "id": "o2",
+        "text": "Solo la amarilla"
+      },
+      {
+        "id": "o3",
+        "text": "La roja y la amarilla por separado"
+      },
+      {
+        "id": "o4",
+        "text": "Solo la roja"
+      }
+    ],
+    "correctOptionIDs": [
+      "o3"
+    ],
+    "explanation": "Descalificación: se muestran las tarjetas roja y amarilla por separado.",
+    "ruleReference": "Regla 21.6 (p. 48)",
+    "difficulty": "easy",
+    "tags": [
+      "sanciones",
+      "tarjetas"
+    ]
+  },
+  {
+    "id": "q-vb-fal-easy-07",
+    "sportId": "volleyball",
+    "topicId": "voleibol-faltas-sanciones",
+    "testSetId": "voleibol-faltas-sanciones-easy-t1",
+    "type": "trueFalse",
+    "prompt": "Un jugador comete falta si toca el balón en el espacio adversario antes del golpe de ataque del adversario.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Verdadero"
+      },
+      {
+        "id": "o2",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "Tocar el balón en el espacio adversario antes del golpe de ataque del adversario es falta del jugador en la red.",
+    "ruleReference": "Regla 11.4.1 (p. 31)",
+    "difficulty": "easy",
+    "tags": [
+      "faltas",
+      "red"
+    ]
+  },
+  {
+    "id": "q-vb-fal-easy-08",
+    "sportId": "volleyball",
+    "topicId": "voleibol-faltas-sanciones",
+    "testSetId": "voleibol-faltas-sanciones-easy-t1",
+    "type": "trueFalse",
+    "prompt": "Tocar la red fuera de las antenas no se considera falta (salvo toque asistido).",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Verdadero"
+      },
+      {
+        "id": "o2",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "Los jugadores pueden tocar postes, cuerdas u otros objetos fuera de las antenas, incluida la red, siempre que no interfiera con el juego.",
+    "ruleReference": "Reglas 11.3.2 y 11.4.4 (p. 31)",
+    "difficulty": "easy",
+    "tags": [
+      "faltas",
+      "red"
+    ]
+  },
+  {
+    "id": "q-vb-fal-easy-09",
+    "sportId": "volleyball",
+    "topicId": "voleibol-faltas-sanciones",
+    "testSetId": "voleibol-faltas-sanciones-easy-t1",
+    "type": "singleChoice",
+    "prompt": "Dos adversarios cometen faltas simultáneamente. ¿Qué se sanciona?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Punto para el equipo que sacaba"
+      },
+      {
+        "id": "o2",
+        "text": "Punto para el equipo receptor"
+      },
+      {
+        "id": "o3",
+        "text": "Doble falta y se repite la jugada"
+      },
+      {
+        "id": "o4",
+        "text": "Se anula el set"
+      }
+    ],
+    "correctOptionIDs": [
+      "o3"
+    ],
+    "explanation": "Si dos o más faltas son cometidas simultáneamente por jugadores adversarios, se sanciona doble falta y se repite la jugada.",
+    "ruleReference": "Regla 6.1.2.2 (p. 22)",
+    "difficulty": "easy",
+    "tags": [
+      "faltas"
+    ]
+  },
+  {
+    "id": "q-vb-fal-easy-10",
+    "sportId": "volleyball",
+    "topicId": "voleibol-faltas-sanciones",
+    "testSetId": "voleibol-faltas-sanciones-easy-t1",
+    "type": "trueFalse",
+    "prompt": "Un jugador puede penetrar en el espacio adversario por debajo de la red si no interfiere con el juego del adversario.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Verdadero"
+      },
+      {
+        "id": "o2",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "Se permite penetrar en el espacio adversario por debajo de la red a condición de no interferir con el juego del adversario.",
+    "ruleReference": "Regla 11.2.1 (p. 30)",
+    "difficulty": "easy",
+    "tags": [
+      "red",
+      "penetración"
+    ]
+  },
+  {
+    "id": "q-vb-fal-medium-01",
+    "sportId": "volleyball",
+    "topicId": "voleibol-faltas-sanciones",
+    "testSetId": "voleibol-faltas-sanciones-medium-t1",
+    "type": "singleChoice",
+    "prompt": "Dos o más faltas se cometen sucesivamente. ¿Cuál se tiene en cuenta?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "La más grave"
+      },
+      {
+        "id": "o2",
+        "text": "Solo la última"
+      },
+      {
+        "id": "o3",
+        "text": "Solo la primera"
+      },
+      {
+        "id": "o4",
+        "text": "Todas"
+      }
+    ],
+    "correctOptionIDs": [
+      "o3"
+    ],
+    "explanation": "Si dos o más faltas son cometidas sucesivamente, solo la primera de ellas es tenida en cuenta.",
+    "ruleReference": "Regla 6.1.2.1 (p. 22)",
+    "difficulty": "medium",
+    "tags": [
+      "faltas"
+    ]
+  },
+  {
+    "id": "q-vb-fal-medium-02",
+    "sportId": "volleyball",
+    "topicId": "voleibol-faltas-sanciones",
+    "testSetId": "voleibol-faltas-sanciones-medium-t1",
+    "type": "singleChoice",
+    "prompt": "¿Cuándo es falta que los pies de un jugador penetren en el campo adversario?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Siempre que algún pie toque el campo adversario"
+      },
+      {
+        "id": "o2",
+        "text": "Cuando penetran completamente en el campo adversario"
+      },
+      {
+        "id": "o3",
+        "text": "Solo si interfiere con el saque"
+      },
+      {
+        "id": "o4",
+        "text": "Nunca, si no hay contacto con el balón"
+      }
+    ],
+    "correctOptionIDs": [
+      "o2"
+    ],
+    "explanation": "Se permite tocar el campo adversario con los pies si alguna parte permanece en contacto con la línea central o sobre ella y no interfiere; es falta si penetran completamente.",
+    "ruleReference": "Reglas 11.4.3 y 11.2.2.1 (pp. 30-31)",
+    "difficulty": "medium",
+    "tags": [
+      "faltas",
+      "penetración"
+    ]
+  },
+  {
+    "id": "q-vb-fal-medium-03",
+    "sportId": "volleyball",
+    "topicId": "voleibol-faltas-sanciones",
+    "testSetId": "voleibol-faltas-sanciones-medium-t1",
+    "type": "singleChoice",
+    "prompt": "¿Cómo se sanciona la primera demora de un equipo en el partido?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Con la expulsión del entrenador"
+      },
+      {
+        "id": "o2",
+        "text": "Con castigo por demora"
+      },
+      {
+        "id": "o3",
+        "text": "Con una amonestación por demora, sin punto"
+      },
+      {
+        "id": "o4",
+        "text": "Con un punto para el adversario"
+      }
+    ],
+    "correctOptionIDs": [
+      "o3"
+    ],
+    "explanation": "La primera demora se sanciona con amonestación por demora; la segunda y siguientes, con castigo por demora.",
+    "ruleReference": "Regla 16.2.2 (p. 40)",
+    "difficulty": "medium",
+    "tags": [
+      "demora",
+      "sanciones"
+    ]
+  },
+  {
+    "id": "q-vb-fal-medium-04",
+    "sportId": "volleyball",
+    "topicId": "voleibol-faltas-sanciones",
+    "testSetId": "voleibol-faltas-sanciones-medium-t1",
+    "type": "trueFalse",
+    "prompt": "Las sanciones por demora permanecen en vigencia durante todo el partido.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Verdadero"
+      },
+      {
+        "id": "o2",
+        "text": "Falso"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "Las sanciones por demora permanecen en vigencia por todo el partido y se registran en la hoja de anotación.",
+    "ruleReference": "Regla 16.2.1.1 (p. 39)",
+    "difficulty": "medium",
+    "tags": [
+      "demora",
+      "sanciones"
+    ]
+  },
+  {
+    "id": "q-vb-fal-medium-05",
+    "sportId": "volleyball",
+    "topicId": "voleibol-faltas-sanciones",
+    "testSetId": "voleibol-faltas-sanciones-medium-t1",
+    "type": "singleChoice",
+    "prompt": "¿Cómo se sanciona la primera conducta ofensiva de un miembro del equipo?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Con amonestación"
+      },
+      {
+        "id": "o2",
+        "text": "Con expulsión"
+      },
+      {
+        "id": "o3",
+        "text": "Con descalificación"
+      },
+      {
+        "id": "o4",
+        "text": "Con castigo"
+      }
+    ],
+    "correctOptionIDs": [
+      "o2"
+    ],
+    "explanation": "La primera conducta ofensiva se sanciona con expulsión sin otras consecuencias.",
+    "ruleReference": "Regla 21.3.2.2 (p. 47)",
+    "difficulty": "medium",
+    "tags": [
+      "sanciones",
+      "conducta"
+    ]
+  },
+  {
+    "id": "q-vb-fal-medium-06",
+    "sportId": "volleyball",
+    "topicId": "voleibol-faltas-sanciones",
+    "testSetId": "voleibol-faltas-sanciones-medium-t1",
+    "type": "singleChoice",
+    "prompt": "¿Cómo se sanciona el primer ataque físico o la amenaza de agresión?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Con expulsión"
+      },
+      {
+        "id": "o2",
+        "text": "Con castigo"
+      },
+      {
+        "id": "o3",
+        "text": "Con amonestación"
+      },
+      {
+        "id": "o4",
+        "text": "Con descalificación"
+      }
+    ],
+    "correctOptionIDs": [
+      "o4"
+    ],
+    "explanation": "El primer ataque físico o intento, o amenaza de agresión, se sanciona con descalificación.",
+    "ruleReference": "Regla 21.3.3.2 (p. 47)",
+    "difficulty": "medium",
+    "tags": [
+      "sanciones",
+      "conducta"
+    ]
+  },
+  {
+    "id": "q-vb-fal-medium-07",
+    "sportId": "volleyball",
+    "topicId": "voleibol-faltas-sanciones",
+    "testSetId": "voleibol-faltas-sanciones-medium-t1",
+    "type": "singleChoice",
+    "prompt": "Un zaguero completa un golpe de ataque desde la zona de frente con el balón completamente por encima del borde superior de la red. ¿Qué es?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Falta de golpe de ataque"
+      },
+      {
+        "id": "o2",
+        "text": "Jugada legal"
+      },
+      {
+        "id": "o3",
+        "text": "Falta de bloqueo"
+      },
+      {
+        "id": "o4",
+        "text": "Falta de posición"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "Un zaguero puede atacar desde la zona de frente solo si al contacto una parte del balón está por debajo del borde superior de la red.",
+    "ruleReference": "Reglas 13.2.3 y 13.3.3 (p. 34)",
+    "difficulty": "medium",
+    "tags": [
+      "ataque",
+      "faltas",
+      "zaguero"
+    ]
+  },
+  {
+    "id": "q-vb-fal-medium-08",
+    "sportId": "volleyball",
+    "topicId": "voleibol-faltas-sanciones",
+    "testSetId": "voleibol-faltas-sanciones-medium-t1",
+    "type": "singleChoice",
+    "prompt": "Un Líbero intenta bloquear. ¿Qué se señala?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Falta de posición"
+      },
+      {
+        "id": "o2",
+        "text": "Sustitución ilegal"
+      },
+      {
+        "id": "o3",
+        "text": "Demora"
+      },
+      {
+        "id": "o4",
+        "text": "Falta de bloqueo"
+      }
+    ],
+    "correctOptionIDs": [
+      "o4"
+    ],
+    "explanation": "El Líbero no puede bloquear ni intentar bloquear (individual o colectivamente); hacerlo es falta de bloqueo.",
+    "ruleReference": "Reglas 14.6.6 y 19.3.1.3 (pp. 35 y 42)",
+    "difficulty": "medium",
+    "tags": [
+      "bloqueo",
+      "líbero",
+      "faltas"
+    ]
+  },
+  {
+    "id": "q-vb-fal-medium-09",
+    "sportId": "volleyball",
+    "topicId": "voleibol-faltas-sanciones",
+    "testSetId": "voleibol-faltas-sanciones-medium-t1",
+    "type": "singleChoice",
+    "prompt": "¿Cuál de estas acciones es una falta de bloqueo?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Tocar el balón que rebota de un bloqueo"
+      },
+      {
+        "id": "o2",
+        "text": "Bloquear en su propio espacio un ataque del adversario"
+      },
+      {
+        "id": "o3",
+        "text": "Bloquear el saque adversario"
+      },
+      {
+        "id": "o4",
+        "text": "Completar un bloqueo un jugador delantero"
+      }
+    ],
+    "correctOptionIDs": [
+      "o3"
+    ],
+    "explanation": "Está prohibido bloquear el saque adversario.",
+    "ruleReference": "Reglas 14.5 y 14.6.3 (p. 35)",
+    "difficulty": "medium",
+    "tags": [
+      "bloqueo",
+      "faltas"
+    ]
+  },
+  {
+    "id": "q-vb-fal-medium-10",
+    "sportId": "volleyball",
+    "topicId": "voleibol-faltas-sanciones",
+    "testSetId": "voleibol-faltas-sanciones-medium-t1",
+    "type": "singleChoice",
+    "prompt": "Un miembro del equipo es expulsado. ¿Qué debe hacer?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Ir al camarín durante el resto del partido"
+      },
+      {
+        "id": "o2",
+        "text": "Pagar un castigo de un punto"
+      },
+      {
+        "id": "o3",
+        "text": "Quedarse en el banco sin intervenir"
+      },
+      {
+        "id": "o4",
+        "text": "Ir al camarín del equipo durante el resto del set"
+      }
+    ],
+    "correctOptionIDs": [
+      "o4"
+    ],
+    "explanation": "El expulsado debe ser sustituido, no participa durante el resto del set y va al camarín hasta completarlo, sin otras consecuencias.",
+    "ruleReference": "Regla 21.3.2.1 (p. 47)",
+    "difficulty": "medium",
+    "tags": [
+      "sanciones",
+      "expulsión"
+    ]
+  },
+  {
+    "id": "q-vb-fal-hard-01",
+    "sportId": "volleyball",
+    "topicId": "voleibol-faltas-sanciones",
+    "testSetId": "voleibol-faltas-sanciones-hard-t1",
+    "type": "singleChoice",
+    "prompt": "Un jugador ya castigado por conducta grosera y expulsado por una segunda conducta grosera comete una tercera en el mismo partido. ¿Qué sanción corresponde?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Castigo"
+      },
+      {
+        "id": "o2",
+        "text": "Expulsión"
+      },
+      {
+        "id": "o3",
+        "text": "Descalificación"
+      },
+      {
+        "id": "o4",
+        "text": "Amonestación"
+      }
+    ],
+    "correctOptionIDs": [
+      "o3"
+    ],
+    "explanation": "La tercera conducta grosera del mismo miembro en el partido se sanciona con descalificación; la repetición se sanciona progresivamente.",
+    "ruleReference": "Reglas 21.3.3.4 y 21.4.2 (pp. 47-48)",
+    "difficulty": "hard",
+    "tags": [
+      "sanciones",
+      "conducta"
+    ]
+  },
+  {
+    "id": "q-vb-fal-hard-02",
+    "sportId": "volleyball",
+    "topicId": "voleibol-faltas-sanciones",
+    "testSetId": "voleibol-faltas-sanciones-hard-t1",
+    "type": "singleChoice",
+    "prompt": "¿Qué consecuencia tiene la expulsión de un entrenador?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Pierde el derecho a intervenir el resto del set y va al camarín hasta completarlo"
+      },
+      {
+        "id": "o2",
+        "text": "Solo se anota un punto al adversario"
+      },
+      {
+        "id": "o3",
+        "text": "Debe permanecer en el banco sin intervenir"
+      },
+      {
+        "id": "o4",
+        "text": "Queda descalificado el resto del partido"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "Un entrenador expulsado pierde su derecho a intervenir en el resto del set y debe ir al camarín del equipo hasta completar el set en curso.",
+    "ruleReference": "Regla 21.3.2.1 (p. 47)",
+    "difficulty": "hard",
+    "tags": [
+      "sanciones",
+      "entrenador"
+    ]
+  },
+  {
+    "id": "q-vb-fal-hard-03",
+    "sportId": "volleyball",
+    "topicId": "voleibol-faltas-sanciones",
+    "testSetId": "voleibol-faltas-sanciones-hard-t1",
+    "type": "singleChoice",
+    "prompt": "Una falta de conducta ocurre entre sets. ¿Cuándo se aplica la sanción?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "No se sanciona hasta el final del partido"
+      },
+      {
+        "id": "o2",
+        "text": "En el set anterior"
+      },
+      {
+        "id": "o3",
+        "text": "Solo si hay protesta"
+      },
+      {
+        "id": "o4",
+        "text": "En el set siguiente"
+      }
+    ],
+    "correctOptionIDs": [
+      "o4"
+    ],
+    "explanation": "Cualquier falta de conducta antes o entre sets se sanciona según la regla 21.3 y las sanciones se aplican en el set siguiente.",
+    "ruleReference": "Regla 21.5 (p. 48)",
+    "difficulty": "hard",
+    "tags": [
+      "sanciones",
+      "sets"
+    ]
+  },
+  {
+    "id": "q-vb-fal-hard-04",
+    "sportId": "volleyball",
+    "topicId": "voleibol-faltas-sanciones",
+    "testSetId": "voleibol-faltas-sanciones-hard-t1",
+    "type": "singleChoice",
+    "prompt": "Se descubre una sustitución ilegal una vez reanudado el juego. ¿Qué se aplica?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Amonestación por demora"
+      },
+      {
+        "id": "o2",
+        "text": "Repetir la jugada"
+      },
+      {
+        "id": "o3",
+        "text": "Solo rectificar la sustitución"
+      },
+      {
+        "id": "o4",
+        "text": "Punto y saque para el adversario, rectificar la sustitución y cancelar los puntos del equipo desde la falta"
+      }
+    ],
+    "correctOptionIDs": [
+      "o4"
+    ],
+    "explanation": "El equipo es penalizado con un punto y el saque para el adversario, se rectifica la sustitución y se cancelan los puntos del equipo en falta desde la falta.",
+    "ruleReference": "Regla 15.9.2 (p. 38)",
+    "difficulty": "hard",
+    "tags": [
+      "sustituciones",
+      "faltas"
+    ]
+  },
+  {
+    "id": "q-vb-fal-hard-05",
+    "sportId": "volleyball",
+    "topicId": "voleibol-faltas-sanciones",
+    "testSetId": "voleibol-faltas-sanciones-hard-t1",
+    "type": "singleChoice",
+    "prompt": "¿Qué ocurre con la primera solicitud improcedente de un equipo en el partido, si no afecta ni demora el juego?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Se concede igualmente"
+      },
+      {
+        "id": "o2",
+        "text": "Amonestación por demora"
+      },
+      {
+        "id": "o3",
+        "text": "Se rechaza y se registra en la hoja de anotación, sin otras consecuencias"
+      },
+      {
+        "id": "o4",
+        "text": "Castigo por demora"
+      }
+    ],
+    "correctOptionIDs": [
+      "o3"
+    ],
+    "explanation": "La primera solicitud improcedente que no afecte o demore el juego se rechaza y se registra sin otras consecuencias; las siguientes constituyen demora.",
+    "ruleReference": "Reglas 15.11.2 y 15.11.3 (p. 39)",
+    "difficulty": "hard",
+    "tags": [
+      "demora",
+      "solicitudes"
+    ]
+  },
+  {
+    "id": "q-vb-fal-hard-06",
+    "sportId": "volleyball",
+    "topicId": "voleibol-faltas-sanciones",
+    "testSetId": "voleibol-faltas-sanciones-hard-t1",
+    "type": "singleChoice",
+    "prompt": "Un jugador expulsado no puede ser sustituido ni legal ni excepcionalmente. ¿Qué ocurre?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Se repite el set"
+      },
+      {
+        "id": "o2",
+        "text": "Se descuenta un punto al equipo"
+      },
+      {
+        "id": "o3",
+        "text": "Continúa con cinco jugadores"
+      },
+      {
+        "id": "o4",
+        "text": "El equipo es declarado incompleto"
+      }
+    ],
+    "correctOptionIDs": [
+      "o4"
+    ],
+    "explanation": "El expulsado debe sustituirse legalmente; si no es posible, excepcionalmente; si tampoco, el equipo es declarado incompleto.",
+    "ruleReference": "Regla 15.8 (p. 38)",
+    "difficulty": "hard",
+    "tags": [
+      "sustituciones",
+      "sanciones"
+    ]
+  },
+  {
+    "id": "q-vb-fal-hard-07",
+    "sportId": "volleyball",
+    "topicId": "voleibol-faltas-sanciones",
+    "testSetId": "voleibol-faltas-sanciones-hard-t1",
+    "type": "singleChoice",
+    "prompt": "Un equipo es declarado incompleto para el set. ¿Qué ocurre?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Pierde el set; al adversario se le otorgan los puntos necesarios y el incompleto conserva los suyos"
+      },
+      {
+        "id": "o2",
+        "text": "Pierde el partido siempre"
+      },
+      {
+        "id": "o3",
+        "text": "Se repite el set"
+      },
+      {
+        "id": "o4",
+        "text": "Pierde todos sus puntos y sets"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "El equipo incompleto pierde el set (o el partido) y mantiene sus puntos y sets; al adversario se le otorgan los necesarios para ganar.",
+    "ruleReference": "Regla 6.4.3 (p. 23)",
+    "difficulty": "hard",
+    "tags": [
+      "equipo incompleto"
+    ]
+  },
+  {
+    "id": "q-vb-fal-hard-08",
+    "sportId": "volleyball",
+    "topicId": "voleibol-faltas-sanciones",
+    "testSetId": "voleibol-faltas-sanciones-hard-t1",
+    "type": "singleChoice",
+    "prompt": "Ocurre una interferencia externa durante el juego. ¿Qué se hace?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Se detiene el juego y se repite la jugada"
+      },
+      {
+        "id": "o2",
+        "text": "Punto para el equipo receptor"
+      },
+      {
+        "id": "o3",
+        "text": "Continúa la jugada"
+      },
+      {
+        "id": "o4",
+        "text": "Punto para el equipo que sacaba"
+      }
+    ],
+    "correctOptionIDs": [
+      "o1"
+    ],
+    "explanation": "Si ocurre una interferencia externa durante el juego, este debe detenerse y la jugada repetirse.",
+    "ruleReference": "Regla 17.2 (p. 40)",
+    "difficulty": "hard",
+    "tags": [
+      "interrupciones"
+    ]
+  },
+  {
+    "id": "q-vb-fal-hard-09",
+    "sportId": "volleyball",
+    "topicId": "voleibol-faltas-sanciones",
+    "testSetId": "voleibol-faltas-sanciones-hard-t1",
+    "type": "singleChoice",
+    "prompt": "Se descubre antes de la siguiente jugada un reemplazo ilegal de Líbero. ¿Qué se hace?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Se cancelan los puntos del equipo"
+      },
+      {
+        "id": "o2",
+        "text": "Los árbitros lo corrigen y se sanciona al equipo por demora"
+      },
+      {
+        "id": "o3",
+        "text": "Punto y saque para el adversario"
+      },
+      {
+        "id": "o4",
+        "text": "No se sanciona"
+      }
+    ],
+    "correctOptionIDs": [
+      "o2"
+    ],
+    "explanation": "Si se descubre antes de la siguiente jugada, se corrige y el equipo es sancionado por demora; si se descubre tras el golpe de saque, se trata como sustitución ilegal.",
+    "ruleReference": "Regla 19.3.2.9 (pp. 43-44)",
+    "difficulty": "hard",
+    "tags": [
+      "líbero",
+      "demora"
+    ]
+  },
+  {
+    "id": "q-vb-fal-hard-10",
+    "sportId": "volleyball",
+    "topicId": "voleibol-faltas-sanciones",
+    "testSetId": "voleibol-faltas-sanciones-hard-t1",
+    "type": "singleChoice",
+    "prompt": "Un Líbero ataca con el balón completamente por encima del borde superior de la red. ¿Qué es?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Jugada legal si ataca desde detrás de la línea de ataque"
+      },
+      {
+        "id": "o2",
+        "text": "Falta de bloqueo"
+      },
+      {
+        "id": "o3",
+        "text": "Doble golpe"
+      },
+      {
+        "id": "o4",
+        "text": "Falta de golpe de ataque"
+      }
+    ],
+    "correctOptionIDs": [
+      "o4"
+    ],
+    "explanation": "El Líbero no puede completar un golpe de ataque desde ningún lugar si al contacto el balón está completamente por encima del borde superior de la red.",
+    "ruleReference": "Reglas 13.3.5 y 19.3.1.2 (pp. 34 y 42)",
+    "difficulty": "hard",
+    "tags": [
+      "líbero",
+      "ataque",
+      "faltas"
+    ]
+  }
+]

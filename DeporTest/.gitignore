@@ -1,0 +1,22 @@
+# Xcode
+DerivedData/
+xcuserdata/
+*.xcuserstate
+
+# SwiftPM
+.build/
+
+# CocoaPods (si aplica)
+Pods/
+Podfile.lock
+
+# Carthage (si aplica)
+Carthage/Build/
+
+# Fastlane (si aplica)
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+
+# Otros
+.DS_Store
