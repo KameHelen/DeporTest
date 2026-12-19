@@ -51,6 +51,28 @@ public final class QuestionBankLoader {
         }
     }
 
+    // MARK: - Contenido opcional (señales, normativa)
+
+    /// Si el archivo no existe devuelve una lista vacía: es contenido opcional.
+    private func loadOptionalList<T: Decodable>(resource: String) -> [T] {
+        guard let url = Bundle.main.url(forResource: resource, withExtension: "json") else { return [] }
+        do {
+            let data = try Data(contentsOf: url)
+            return try decoder.decode([T].self, from: data)
+        } catch {
+            print("No se pudo leer \(resource).json: \(error)")
+            return []
+        }
+    }
+
+    public func loadSignals(resource: String) -> [RefereeSignal] {
+        loadOptionalList(resource: resource)
+    }
+
+    public func loadRuleUpdates(resource: String) -> [RuleUpdate] {
+        loadOptionalList(resource: resource)
+    }
+
     // MARK: - Progress persistence
     public func loadTestsProgress() -> [String: TestProgress] {
         do {

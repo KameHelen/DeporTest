@@ -37,6 +37,7 @@ public struct TestSet: Codable, Identifiable, Hashable {
     public let sportId: String
     public let topicId: String
     public let name: String
+    /// Número del test dentro de su tema y dificultad (Test 1, Test 2...)
     public let order: Int
     public let difficulty: Difficulty
 }
@@ -45,6 +46,13 @@ public enum QuestionType: String, Codable, Hashable {
     case singleChoice
     case multipleChoice
     case trueFalse
+}
+
+/// Tipo de contenido de la pregunta. Es opcional en el JSON: si falta, se trata como teoría.
+public enum QuestionCategory: String, Codable, Hashable {
+    case theory
+    case practicalCase   // caso práctico
+    case signal          // señalización de arbitraje
 }
 
 public struct QuestionOption: Codable, Identifiable, Hashable {
@@ -65,6 +73,17 @@ public struct Question: Codable, Identifiable, Hashable {
     public let ruleReference: String?
     public let difficulty: Difficulty
     public let tags: [String]
+
+    // Campos opcionales preparados para el contenido futuro (el JSON actual sigue siendo válido)
+    /// Nombre de una imagen del catálogo de Assets que se muestra bajo el enunciado
+    public let imageName: String?
+    /// theory (por defecto), practicalCase o signal
+    public let category: QuestionCategory?
+    /// Las preguntas que plantean lo mismo con otra redacción comparten groupId;
+    /// en aleatorio y Extremo solo entra una de cada grupo.
+    public let groupId: String?
+    /// id de la pregunta a la que continúa (por ejemplo, "¿y si es la segunda vez?")
+    public let followUpOf: String?
 
     /// true si la selección coincide exactamente con las opciones correctas
     public func isCorrect(_ selected: Set<String>) -> Bool {
@@ -161,13 +180,53 @@ public struct ExtremeProgress: Codable, Hashable {
     }
 }
 
+// MARK: - Contenido de apoyo (señales y normativa)
+
+/// Señal oficial de arbitraje (Diagramas 11 y 12 del reglamento)
+public struct RefereeSignal: Codable, Identifiable, Hashable {
+    public let id: String
+    public let sportId: String
+    /// Número tal como aparece en el diagrama ("6a", "L1"...)
+    public let code: String
+    /// "Árbitros", "Jueces de línea"...
+    public let group: String
+    public let name: String
+    public let description: String
+    public let rules: String?
+    /// Imagen del catálogo de Assets (si no existe se muestra un icono)
+    public let imageName: String?
+}
+
+/// Cambio de normativa respecto a la versión anterior del reglamento
+public struct RuleUpdate: Codable, Identifiable, Hashable {
+    public let id: String
+    public let sportId: String
+    public let title: String
+    public let summary: String
+    public let ruleReference: String?
+    /// Fecha de entrada en vigor en texto libre, p. ej. "1 de julio de 2025"
+    public let effectiveDate: String?
+    /// Qué decía antes de la actualización
+    public let previousRule: String?
+}
+
 // MARK: - Session helpers
 
 public extension Array where Element == Question {
     /// Baraja el orden de las preguntas y, dentro de cada una, el orden de sus opciones.
     /// Los IDs de las opciones no cambian, así que `correctOptionIDs` sigue siendo válido.
-    func shuffledForSession() -> [Question] {
-        return self.shuffled().map { q in
+    /// Con `uniqueGroups` solo se conserva una pregunta de cada `groupId`
+    /// (las que plantean lo mismo con otra redacción).
+    func shuffledForSession(uniqueGroups: Bool = false) -> [Question] {
+        var source = self.shuffled()
+        if uniqueGroups {
+            var seen = Set<String>()
+            source = source.filter { q in
+                guard let group = q.groupId else { return true }
+                return seen.insert(group).inserted
+            }
+        }
+        return source.map { q in
             Question(
                 id: q.id,
                 sportId: q.sportId,
@@ -180,7 +239,11 @@ public extension Array where Element == Question {
                 explanation: q.explanation,
                 ruleReference: q.ruleReference,
                 difficulty: q.difficulty,
-                tags: q.tags
+                tags: q.tags,
+                imageName: q.imageName,
+                category: q.category,
+                groupId: q.groupId,
+                followUpOf: q.followUpOf
             )
         }
     }
@@ -198,6 +261,8 @@ public final class AppState: ObservableObject {
     @Published public var sports: [Sport]
     @Published public var topics: [Topic]
     @Published public var testSets: [TestSet]
+    @Published public var signals: [RefereeSignal]
+    @Published public var ruleUpdates: [RuleUpdate]
 
     /// Servicio de ranking. Hoy es local (demo); para CloudKit/backend basta con
     /// pasar otra implementación de `RankingService` aquí, sin tocar las vistas.
@@ -210,6 +275,8 @@ public final class AppState: ObservableObject {
                 sports: [Sport] = [],
                 topics: [Topic] = [],
                 testSets: [TestSet] = [],
+                signals: [RefereeSignal] = [],
+                ruleUpdates: [RuleUpdate] = [],
                 rankingService: any RankingService = LocalRankingService()) {
         self.rankingService = rankingService
         self.profile = profile
@@ -219,9 +286,11 @@ public final class AppState: ObservableObject {
         self.sports = sports
         self.topics = topics
         self.testSets = testSets
+        self.signals = signals
+        self.ruleUpdates = ruleUpdates
     }
 
-    /// Carga el seed de Voleibol, sus temas, tests y el progreso guardado.
+    /// Carga el seed de Voleibol, sus temas, tests, señales, normativa y el progreso guardado.
     /// Para añadir otro deporte: crear otra función análoga (o leer deportes/temas de JSON).
     public func loadVolleyball() throws {
         let loader = QuestionBankLoader.shared
@@ -235,24 +304,53 @@ public final class AppState: ObservableObject {
             Topic(id: "voleibol-faltas-sanciones", sportId: sportId, name: "Faltas y Sanciones", order: 4)
         ]
 
-        var sets: [TestSet] = []
-        for topic in volleyballTopics {
-            for (i, diff) in Difficulty.allCases.enumerated() {
-                sets.append(TestSet(id: "\(topic.id)-\(diff.rawValue)-t1",
-                                    sportId: sportId,
-                                    topicId: topic.id,
-                                    name: "\(diff.displayName) — Test 1",
-                                    order: i + 1,
-                                    difficulty: diff))
-            }
-        }
-
         allQuestions = questions
         sports = [Sport(id: sportId, name: "Voleibol", symbol: "volleyball.fill")]
         topics = volleyballTopics
-        testSets = sets
+        // Los tests se descubren a partir de los testSetId del banco de preguntas:
+        // añadir "…-easy-t2", "…-easy-t3"… en el JSON los hace aparecer sin tocar código.
+        testSets = AppState.buildTestSets(from: questions)
+        signals = loader.loadSignals(resource: "volleyball_signals")
+        ruleUpdates = loader.loadRuleUpdates(resource: "volleyball_rule_updates")
         testsProgress = loader.loadTestsProgress()
         extremeProgress = loader.loadExtremeProgress()
         profile = loader.loadProfile()
+    }
+
+    // MARK: Progreso por modo (estudio y examen se guardan por separado)
+
+    /// Estudio conserva la clave de siempre (así no se pierde lo ya guardado);
+    /// examen usa el prefijo "exam|".
+    static func progressKey(testSetId: String, mode: QuizMode) -> String {
+        mode == .exam ? "exam|\(testSetId)" : testSetId
+    }
+
+    func progress(testSetId: String, mode: QuizMode) -> TestProgress? {
+        testsProgress[Self.progressKey(testSetId: testSetId, mode: mode)]
+    }
+
+    // MARK: Tests descubiertos desde el banco
+
+    static func buildTestSets(from questions: [Question]) -> [TestSet] {
+        var result: [TestSet] = []
+        var seen = Set<String>()
+        for q in questions {
+            guard let id = q.testSetId, !seen.contains(id) else { continue }
+            seen.insert(id)
+            let number = testNumber(from: id) ?? 1
+            result.append(TestSet(id: id,
+                                  sportId: q.sportId,
+                                  topicId: q.topicId,
+                                  name: "\(q.difficulty.displayName) — Test \(number)",
+                                  order: number,
+                                  difficulty: q.difficulty))
+        }
+        return result
+    }
+
+    /// "voleibol-toques-easy-t12" -> 12
+    private static func testNumber(from id: String) -> Int? {
+        guard let range = id.range(of: "-t", options: .backwards) else { return nil }
+        return Int(id[range.upperBound...])
     }
 }

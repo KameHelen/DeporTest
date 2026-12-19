@@ -1,0 +1,313 @@
+
+[
+  {
+    "id": "vb-signal-1",
+    "sportId": "volleyball",
+    "code": "1",
+    "group": "Árbitros",
+    "name": "Autorización del saque",
+    "description": "Mover la mano para indicar la dirección del saque",
+    "rules": "12.3, 22.2.1.1",
+    "imageName": "signal-1"
+  },
+  {
+    "id": "vb-signal-2",
+    "sportId": "volleyball",
+    "code": "2",
+    "group": "Árbitros",
+    "name": "Equipo que saca",
+    "description": "Extender el brazo hacia el lado del equipo que sacará",
+    "rules": "22.2.3.1, 22.2.3.2, 22.2.3.4",
+    "imageName": "signal-2"
+  },
+  {
+    "id": "vb-signal-3",
+    "sportId": "volleyball",
+    "code": "3",
+    "group": "Árbitros",
+    "name": "Cambio de campos",
+    "description": "Levantar los antebrazos adelante y atrás y rotarlos alrededor del cuerpo",
+    "rules": "18.2",
+    "imageName": "signal-3"
+  },
+  {
+    "id": "vb-signal-4",
+    "sportId": "volleyball",
+    "code": "4",
+    "group": "Árbitros",
+    "name": "Tiempo de descanso",
+    "description": "Colocar la palma de una mano sobre los dedos de la otra, mantenerlas verticalmente (formando una T) y luego indicar al equipo solicitante",
+    "rules": "15.4.1",
+    "imageName": "signal-4"
+  },
+  {
+    "id": "vb-signal-5",
+    "sportId": "volleyball",
+    "code": "5",
+    "group": "Árbitros",
+    "name": "Sustitución",
+    "description": "Movimiento circular de un antebrazo alrededor del otro",
+    "rules": "15.5.1, 15.5.2, 15.8",
+    "imageName": "signal-5"
+  },
+  {
+    "id": "vb-signal-6a",
+    "sportId": "volleyball",
+    "code": "6a",
+    "group": "Árbitros",
+    "name": "Amonestación por falta de conducta",
+    "description": "Mostrar una tarjeta amarilla para amonestar",
+    "rules": "21.1, 21.6, 23.3.2.2",
+    "imageName": "signal-6a"
+  },
+  {
+    "id": "vb-signal-6b",
+    "sportId": "volleyball",
+    "code": "6b",
+    "group": "Árbitros",
+    "name": "Castigo por falta de conducta",
+    "description": "Mostrar una tarjeta roja para castigar",
+    "rules": "21.3.1, 21.6, 23.3.2.2",
+    "imageName": "signal-6b"
+  },
+  {
+    "id": "vb-signal-7",
+    "sportId": "volleyball",
+    "code": "7",
+    "group": "Árbitros",
+    "name": "Expulsión",
+    "description": "Mostrar ambas tarjetas juntas para expulsar",
+    "rules": "21.3.2, 21.6, 23.3.2.2",
+    "imageName": "signal-7"
+  },
+  {
+    "id": "vb-signal-8",
+    "sportId": "volleyball",
+    "code": "8",
+    "group": "Árbitros",
+    "name": "Descalificación",
+    "description": "Mostrar las tarjetas amarilla y roja separadamente para descalificar",
+    "rules": "21.3.3, 21.6, 23.3.2.2",
+    "imageName": "signal-8"
+  },
+  {
+    "id": "vb-signal-9",
+    "sportId": "volleyball",
+    "code": "9",
+    "group": "Árbitros",
+    "name": "Final de set (o de partido)",
+    "description": "Cruzar los antebrazos delante del pecho, manos abiertas",
+    "rules": "6.2, 6.3",
+    "imageName": "signal-9"
+  },
+  {
+    "id": "vb-signal-10",
+    "sportId": "volleyball",
+    "code": "10",
+    "group": "Árbitros",
+    "name": "Balón no lanzado o soltado en el golpe de saque",
+    "description": "Levantar el brazo extendido, con la palma de la mano hacia arriba",
+    "rules": "12.4.1",
+    "imageName": "signal-10"
+  },
+  {
+    "id": "vb-signal-11",
+    "sportId": "volleyball",
+    "code": "11",
+    "group": "Árbitros",
+    "name": "Demora en el saque",
+    "description": "Levantar 8 dedos, desplegados entre sí",
+    "rules": "12.4.4",
+    "imageName": "signal-11"
+  },
+  {
+    "id": "vb-signal-12",
+    "sportId": "volleyball",
+    "code": "12",
+    "group": "Árbitros",
+    "name": "Falta de bloqueo o pantalla",
+    "description": "Levantar ambos brazos verticalmente, palmas hacia adelante",
+    "rules": "12.5, 12.6.2.3, 14.6.3, 19.3.1.3, 23.3.2.3a, g, 24.3.2.4",
+    "imageName": "signal-12"
+  },
+  {
+    "id": "vb-signal-13",
+    "sportId": "volleyball",
+    "code": "13",
+    "group": "Árbitros",
+    "name": "Falta de posición o de rotación",
+    "description": "Hacer un movimiento circular con el dedo índice",
+    "rules": "7.5, 7.7, 23.3.2.3a, 24.3.2.2",
+    "imageName": "signal-13"
+  },
+  {
+    "id": "vb-signal-14",
+    "sportId": "volleyball",
+    "code": "14",
+    "group": "Árbitros",
+    "name": "Balón «dentro»",
+    "description": "Apuntar el brazo y los dedos hacia el piso",
+    "rules": "8.3",
+    "imageName": "signal-14"
+  },
+  {
+    "id": "vb-signal-15",
+    "sportId": "volleyball",
+    "code": "15",
+    "group": "Árbitros",
+    "name": "Balón «fuera»",
+    "description": "Levantar los antebrazos verticalmente, manos abiertas, palmas hacia el cuerpo",
+    "rules": "8.4.1, 8.4.2, 8.4.3, 8.4.4, 24.3.2.5, 24.3.2.7, 24.3.2.8",
+    "imageName": "signal-15"
+  },
+  {
+    "id": "vb-signal-16",
+    "sportId": "volleyball",
+    "code": "16",
+    "group": "Árbitros",
+    "name": "Retención",
+    "description": "Levantar el antebrazo lentamente, palma de la mano hacia arriba",
+    "rules": "9.2.2, 9.3.3, 23.3.2.3b",
+    "imageName": "signal-16"
+  },
+  {
+    "id": "vb-signal-17",
+    "sportId": "volleyball",
+    "code": "17",
+    "group": "Árbitros",
+    "name": "Doble golpe",
+    "description": "Levantar dos dedos, desplegados entre sí",
+    "rules": "9.3.4, 23.3.2.3b",
+    "imageName": "signal-17"
+  },
+  {
+    "id": "vb-signal-18",
+    "sportId": "volleyball",
+    "code": "18",
+    "group": "Árbitros",
+    "name": "Cuatro toques",
+    "description": "Levantar cuatro dedos, desplegados entre sí",
+    "rules": "9.3.1, 23.3.2.3b",
+    "imageName": "signal-18"
+  },
+  {
+    "id": "vb-signal-19",
+    "sportId": "volleyball",
+    "code": "19",
+    "group": "Árbitros",
+    "name": "Red tocada por un jugador / balón de saque que toca la red entre las antenas y no pasa el plano vertical de la red",
+    "description": "Indicar el lado relevante de la red con la mano correspondiente",
+    "rules": "11.4.4, 12.6.2.1",
+    "imageName": "signal-19"
+  },
+  {
+    "id": "vb-signal-20",
+    "sportId": "volleyball",
+    "code": "20",
+    "group": "Árbitros",
+    "name": "Rebasar con las manos el plano vertical de la red",
+    "description": "Colocar una mano por encima de la red, palma hacia abajo",
+    "rules": "11.4.1, 13.3.1, 14.3, 14.6.1, 23.3.2.3c",
+    "imageName": "signal-20"
+  },
+  {
+    "id": "vb-signal-21",
+    "sportId": "volleyball",
+    "code": "21",
+    "group": "Árbitros",
+    "name": "Falta de golpe de ataque",
+    "description": "Hacer un movimiento hacia abajo con el antebrazo, mano abierta",
+    "rules": "13.3.3, 13.3.4, 13.3.5, 13.3.6, 23.3.2.3d, e, 24.3.2.4",
+    "imageName": "signal-21"
+  },
+  {
+    "id": "vb-signal-22",
+    "sportId": "volleyball",
+    "code": "22",
+    "group": "Árbitros",
+    "name": "Penetración en el espacio adversario / balón que cruza el espacio inferior / el sacador toca la cancha (línea final) / el jugador pisa fuera de su cancha en el momento del golpe de saque",
+    "description": "Indicar la línea central o la línea respectiva",
+    "rules": "8.4.5, 11.2.2, 12.4.3, 23.3.2.3a, f, 24.3.2.1",
+    "imageName": "signal-22"
+  },
+  {
+    "id": "vb-signal-23",
+    "sportId": "volleyball",
+    "code": "23",
+    "group": "Árbitros",
+    "name": "Doble falta y repetición de la jugada",
+    "description": "Levantar ambos pulgares verticalmente",
+    "rules": "6.1.2.2, 17.2, 22.2.3.4",
+    "imageName": "signal-23"
+  },
+  {
+    "id": "vb-signal-24",
+    "sportId": "volleyball",
+    "code": "24",
+    "group": "Árbitros",
+    "name": "Balón tocado",
+    "description": "Rozar con la palma de una mano los dedos de la otra, mantener verticalmente",
+    "rules": "23.3.2.3b, 24.2.2",
+    "imageName": "signal-24"
+  },
+  {
+    "id": "vb-signal-25",
+    "sportId": "volleyball",
+    "code": "25",
+    "group": "Árbitros",
+    "name": "Amonestación por demora / castigo por demora",
+    "description": "Cubrir la muñeca con una tarjeta amarilla (amonestación) y una tarjeta roja (castigo)",
+    "rules": "15.11.3, 16.2.2, 16.2.3, 23.3.2.2",
+    "imageName": "signal-25"
+  },
+  {
+    "id": "vb-signal-l1",
+    "sportId": "volleyball",
+    "code": "L1",
+    "group": "Jueces de línea",
+    "name": "Balón «dentro»",
+    "description": "Apuntar hacia abajo con la bandera",
+    "rules": "8.3, 29.2.1.1",
+    "imageName": "signal-l1"
+  },
+  {
+    "id": "vb-signal-l2",
+    "sportId": "volleyball",
+    "code": "L2",
+    "group": "Jueces de línea",
+    "name": "Balón «fuera»",
+    "description": "Levantar la bandera verticalmente",
+    "rules": "8.4.1, 29.2.1.1",
+    "imageName": "signal-l2"
+  },
+  {
+    "id": "vb-signal-l3",
+    "sportId": "volleyball",
+    "code": "L3",
+    "group": "Jueces de línea",
+    "name": "Balón tocado",
+    "description": "Levantar la bandera y tocar la punta con la palma de la mano libre",
+    "rules": "29.2.1.2",
+    "imageName": "signal-l3"
+  },
+  {
+    "id": "vb-signal-l4",
+    "sportId": "volleyball",
+    "code": "L4",
+    "group": "Jueces de línea",
+    "name": "Faltas del espacio de paso, balón que toca un objeto externo, o falta de pie de cualquier jugador durante el saque",
+    "description": "Agitar la bandera sobre la cabeza e indicar la antena o la línea respectiva",
+    "rules": "8.4.2, 8.4.3, 8.4.4, 12.4.3, 29.2.1.3, 29.2.1.4, 29.2.1.6, 29.2.1.7",
+    "imageName": "signal-l4"
+  },
+  {
+    "id": "vb-signal-l5",
+    "sportId": "volleyball",
+    "code": "L5",
+    "group": "Jueces de línea",
+    "name": "Decisión imposible",
+    "description": "Levantar y cruzar ambos brazos y manos frente al pecho",
+    "rules": null,
+    "imageName": "signal-l5"
+  }
+]
