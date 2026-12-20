@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>API_KEY</key>
+	<string>AIzaSyBwnPw0RiO4EdeKkdjYjO66R8YxEFbMzf4</string>
+	<key>GCM_SENDER_ID</key>
+	<string>1066200869824</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>Elena.DeporTest</string>
+	<key>PROJECT_ID</key>
+	<string>deportest-f4ca4</string>
+	<key>STORAGE_BUCKET</key>
+	<string>deportest-f4ca4.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:1066200869824:ios:34dd82d9cd747a7dd43625</string>
+</dict>
+</plist>

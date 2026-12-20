@@ -1,0 +1,55 @@
+
+[
+  {
+    "id": "vb-update-2627-01-sustituciones",
+    "sportId": "volleyball",
+    "title": "Sustituciones: de 6 a 8 por set",
+    "summary": "Cada equipo puede solicitar un máximo de dos tiempos de descanso y ocho (8) sustituciones por set. El único cambio es el número de sustituciones. El resto de límites a las sustituciones sigue vigente: por ejemplo, un colocador y un opuesto no pueden ser sustituidos, volver a la pista y repetir el proceso hasta agotar las 8 sustituciones con esos dos jugadores.",
+    "effectiveDate": "Temporada 2026/27",
+    "ruleReference": "Regla 15.1 (p. 36) · ESVÓLEY · 28/09/2026",
+    "previousRule": "Máximo de dos tiempos de descanso y seis sustituciones por set."
+  },
+  {
+    "id": "vb-update-2627-02-balon-techo",
+    "sportId": "volleyball",
+    "title": "Balón que toca el techo",
+    "summary": "Si tras el primer o el segundo toque el balón toca parte de la infraestructura del techo (techo, cables, marcador…) y es jugable en el propio lado de la pista, es decir, no pasa al campo contrario, el rally continúa y el mismo equipo puede dar el segundo o el tercer toque. Si tras tocar el techo el balón pasa al campo contrario, es falta y el equipo pierde el punto. Se considera «techo» el techo y todo lo que cuelgue de él.",
+    "effectiveDate": "Temporada 2026/27",
+    "ruleReference": "Afecta a la Regla 8.4.2 · ESVÓLEY · 28/09/2026",
+    "previousRule": "El balón era «fuera» cuando tocaba el techo (Regla 8.4.2 del reglamento 2025-2028)."
+  },
+  {
+    "id": "vb-update-2627-03-calentamiento-saques",
+    "sportId": "volleyball",
+    "title": "Calentamiento de saques por separado",
+    "summary": "Cada equipo dispone de 90 segundos para calentar saques, uno detrás de otro, y el equipo contrario debe abandonar la pista y la zona libre. Orden: -10:00 calentamiento en la red; -3:00 saques del equipo A; -1:30 saques del equipo B; 0:00 fin del calentamiento y los equipos van al banquillo.\n\nAclaraciones: mientras calienta el equipo A, los balones del campo B los recoge el propio equipo A con ayuda de los recogepelotas. Los equipos pueden sacar desde ambos lados de la pista, porque cada equipo puede utilizar toda la pista. El equipo que no está sacando no puede calentar con balones y debe mantenerse fuera de la pista, por ejemplo en el banquillo.",
+    "effectiveDate": "Temporada 2026/27",
+    "ruleReference": "ESVÓLEY · 28/09/2026"
+  },
+  {
+    "id": "vb-update-2627-04-doble-golpe",
+    "sportId": "volleyball",
+    "title": "Doble golpe (9.3.4): se mantiene",
+    "summary": "Cuando el balón se pasa entre compañeros de equipo con un pase de dedos, están permitidos los contactos consecutivos con el balón en las manos siempre que ocurran durante la misma acción. Sigue igual que la temporada anterior.",
+    "effectiveDate": "Temporada 2026/27",
+    "ruleReference": "Regla 9.3.4 (p. 29) · ESVÓLEY · 28/09/2026",
+    "previousRule": "Sin cambios respecto a la temporada anterior."
+  },
+  {
+    "id": "vb-update-2627-05-balon-llevado",
+    "sportId": "volleyball",
+    "title": "Balón llevado (9.2.2): aclaración en el ataque",
+    "summary": "Se aplicará estrictamente la regla 9.2.2: el balón no puede ser retenido ni acompañado/conducido, y puede rebotar en cualquier dirección. En el ataque («empujar, llevar, atrapar, lanzar») no se debe empujar, levantar ni llevar. El «tip» (golpe) debe ejecutarse con una sola mano, con un tiempo de contacto corto y dirigido en línea recta.\n\nNo se permitirán acciones de ataque con cambios de dirección, ataques con dos manos, empujes, «blockouts» con la mano abierta ni llevadas. Solo se permitirá «tocar» (tip) el balón con un contacto muy breve.",
+    "effectiveDate": "Temporada 2026/27",
+    "ruleReference": "Regla 9.2.2 (p. 29) · ESVÓLEY · 28/09/2026"
+  },
+  {
+    "id": "vb-update-2627-06-falta-posicion-receptor",
+    "sportId": "volleyball",
+    "title": "Falta de posición del equipo receptor (interpretación 2026)",
+    "summary": "El silbato del primer árbitro define el orden al servicio, y el lanzamiento del balón por el jugador al saque define el momento en que los jugadores pueden cambiar su posición en el campo. Los jugadores del equipo en recepción pueden abandonar su posición de rotación tras el comienzo de la primera acción del movimiento de saque; por ejemplo, un paso, el lanzamiento del balón o cualquier movimiento de brazos y/o piernas relacionado con el acto de sacar. Acciones como botar el balón o tomar aire no se consideran el inicio de la acción de saque.\n\nEn el momento en que el balón es golpeado por el sacador, cada equipo debe estar ubicado dentro de su propio campo (excepto el sacador).",
+    "effectiveDate": "Temporada 2026/27",
+    "ruleReference": "Regla 7.4 (p. 25) · ESVÓLEY · 28/09/2026",
+    "previousRule": "Los jugadores del equipo receptor debían estar en el orden de rotación en el momento del golpe de saque (Regla 7.4 del reglamento 2025-2028)."
+  }
+]

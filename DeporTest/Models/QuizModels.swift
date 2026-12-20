@@ -253,7 +253,17 @@ public extension Array where Element == Question {
 
 public final class AppState: ObservableObject {
     @Published public var profile: UserProfile {
-        didSet { QuestionBankLoader.shared.saveProfile(profile) }
+        didSet {
+            QuestionBankLoader.shared.saveProfile(profile)
+            // Si desactiva "Competir en ranking", se le borra del ranking online
+            if oldValue.competeInRanking && !profile.competeInRanking {
+                let service = rankingService
+                let sportIds = sports.map(\.id)
+                Task {
+                    for id in sportIds { try? await service.removeScore(sportId: id) }
+                }
+            }
+        }
     }
     @Published public var testsProgress: [String: TestProgress]
     @Published public var extremeProgress: ExtremeProgress

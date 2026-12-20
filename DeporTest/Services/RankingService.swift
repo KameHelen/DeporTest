@@ -40,8 +40,11 @@ public protocol RankingService {
     var isDemo: Bool { get }
     /// Jugadores que compiten en el ranking del deporte (sin necesidad de incluir al usuario actual)
     func fetchRanking(sportId: String) async throws -> [RankingEntry]
-    /// Envía la racha del usuario (el servidor se queda con la mejor)
-    func submitScore(sportId: String, name: String, streak: Int) async throws
+    /// Envía la racha del usuario (el servidor se queda con la mejor) junto con su nick y avatar
+    func submitScore(sportId: String, name: String, streak: Int,
+                     avatarSymbol: String, avatarColorIndex: Int) async throws
+    /// Borra al usuario del ranking (cuando desactiva "Competir en ranking")
+    func removeScore(sportId: String) async throws
 }
 
 /// Implementación local con jugadores de demostración, hasta conectar un backend real.
@@ -65,8 +68,13 @@ public struct LocalRankingService: RankingService {
         }
     }
 
-    public func submitScore(sportId: String, name: String, streak: Int) async throws {
+    public func submitScore(sportId: String, name: String, streak: Int,
+                            avatarSymbol: String, avatarColorIndex: Int) async throws {
         // Sin backend: no hay nada que enviar.
+    }
+
+    public func removeScore(sportId: String) async throws {
+        // Sin backend: no hay nada que borrar.
     }
 }
 

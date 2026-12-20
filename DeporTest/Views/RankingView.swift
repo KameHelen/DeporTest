@@ -207,8 +207,22 @@ struct RankingView: View {
         isLoading = true
         loadFailed = false
         do {
+            // Mantiene al día en el servidor tu nick y tu avatar si compites
+            if isCompeting && myBest > 0 {
+                do {
+                    try await appState.rankingService.submitScore(
+                        sportId: sportId,
+                        name: trimmedName,
+                        streak: myBest,
+                        avatarSymbol: appState.profile.avatarSymbol,
+                        avatarColorIndex: appState.profile.avatarColorIndex)
+                } catch {
+                    print("⚠️ Ranking · error al enviar la racha: \(error)")
+                }
+            }
             others = try await appState.rankingService.fetchRanking(sportId: sportId)
         } catch {
+            print("⚠️ Ranking · error al cargar: \(error)")
             others = []
             loadFailed = true
         }

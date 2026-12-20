@@ -353,8 +353,11 @@ struct ExtremeGlobalView: View {
         let service = appState.rankingService
         let sport = sportId
         let score = streak
+        let symbol = appState.profile.avatarSymbol
+        let colorIndex = appState.profile.avatarColorIndex
         Task {
-            try? await service.submitScore(sportId: sport, name: name, streak: score)
+            try? await service.submitScore(sportId: sport, name: name, streak: score,
+                                           avatarSymbol: symbol, avatarColorIndex: colorIndex)
         }
     }
 }
